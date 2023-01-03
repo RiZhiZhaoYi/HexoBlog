@@ -44,7 +44,119 @@
     REDEFINE.theme_config = {"toc":{"enable":true,"number":true,"expand_all":false,"init_open":true},"style":{"primary_color":"#005080","avatar":"/images/avatar.svg","favicon":"/images/logo.ico","article_img_align":"center","right_side_width":"210px","content_max_width":"1000px","nav_color":{"left":"#f78736","right":"#367df7","transparency":35},"hover":{"shadow":true,"scale":false},"first_screen":{"enable":true,"background_image":{"light":"https://s1.ax1x.com/2023/01/02/pSP08I0.png","dark":"https://s1.ax1x.com/2023/01/02/pSP08I0.png"},"title_color":{"light":"#fff","dark":"#fff"},"description":"日之朝矣的博客"},"scroll":{"progress_bar":{"enable":true},"percent":{"enable":false}}},"local_search":{"enable":true,"preload":true},"code_block":{"copy":true,"style":"mac"},"pjax":{"enable":true},"lazyload":{"enable":true},"version":"0.4.5","friend_links":{"columns":2}};
     REDEFINE.language_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
   </script>
-<meta name="generator" content="Hexo 5.4.2"></head>
+<meta name="generator" content="Hexo 5.4.2"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
 
 
 <body>
@@ -283,6 +395,10 @@
                         <a href="/tags/Linux/">Linux</a>&nbsp;
                     </li>
                 
+                    <li>
+                        | <a href="/tags/%E5%90%8E%E7%AB%AF/">后端</a>&nbsp;
+                    </li>
+                
             </ul>
         </span>
     
@@ -305,48 +421,33 @@
             <div class="article-content markdown-body">
                 <h1 id="Linux文件系统"><a href="#Linux文件系统" class="headerlink" title="Linux文件系统"></a>Linux文件系统</h1><p>一切皆文件</p>
 <p>就连硬件设备也是作为文件出现</p>
-<h2 id="Linux目录结构"><a href="#Linux目录结构" class="headerlink" title="Linux目录结构"></a>Linux目录结构</h2><p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220504182112581.png"
-                      alt="image-20220504182112581"
-                ></p>
+<h2 id="Linux目录结构"><a href="#Linux目录结构" class="headerlink" title="Linux目录结构"></a>Linux目录结构</h2><p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220504182112581.png" alt="image-20220504182112581"></p>
 <h2 id="Linux目录作用"><a href="#Linux目录作用" class="headerlink" title="Linux目录作用"></a>Linux目录作用</h2><ul>
-<li>&#x2F;bin : binary 目录，即可执行文件的目录</li>
-<li>&#x2F;sbin: System Binary: 超级管理员可用的可执行文件目录</li>
-<li>&#x2F;lib: Library 库目录，系统和应用需要的一些库文件</li>
-<li>&#x2F;lib: Library 64位目录，64位系统的库文件</li>
-<li>&#x2F;usr:  user目录，用户级别所有的应用程序和所需要的文件与数据</li>
-<li>&#x2F;boot：引导启动所需要的各种文件</li>
-<li>&#x2F;dev: device 设备管理目录</li>
-<li>&#x2F;etc: 系统管理所需要的配置文件与子目录</li>
-<li>&#x2F;home : 每一个用户对应所有的目录（普通用户）</li>
-<li>&#x2F;root: root用户的用户目录</li>
-<li>&#x2F;opt: optional 可选目录，给第三方软件包专门留下的位置</li>
-<li>&#x2F;media: 识别可移动媒体设备</li>
-<li>&#x2F;mnt: mount（挂载）目录，将外部设备挂载到这里</li>
-<li>&#x2F;proc: process 进程目录</li>
-<li>&#x2F;run：运行目录，当前系统运行信息</li>
-<li>&#x2F;srv: service 系统服务</li>
-<li>&#x2F;sys: system 系统硬件信息相关文件</li>
-<li>&#x2F;tmp: temporary 临时目录，临时存放</li>
-<li>&#x2F;var ：可变目录，经常需要修改的东西，一般是各种log，日志</li>
+<li>/bin : binary 目录，即可执行文件的目录</li>
+<li>/sbin: System Binary: 超级管理员可用的可执行文件目录</li>
+<li>/lib: Library 库目录，系统和应用需要的一些库文件</li>
+<li>/lib: Library 64位目录，64位系统的库文件</li>
+<li>/usr:  user目录，用户级别所有的应用程序和所需要的文件与数据</li>
+<li>/boot：引导启动所需要的各种文件</li>
+<li>/dev: device 设备管理目录</li>
+<li>/etc: 系统管理所需要的配置文件与子目录</li>
+<li>/home : 每一个用户对应所有的目录（普通用户）</li>
+<li>/root: root用户的用户目录</li>
+<li>/opt: optional 可选目录，给第三方软件包专门留下的位置</li>
+<li>/media: 识别可移动媒体设备</li>
+<li>/mnt: mount（挂载）目录，将外部设备挂载到这里</li>
+<li>/proc: process 进程目录</li>
+<li>/run：运行目录，当前系统运行信息</li>
+<li>/srv: service 系统服务</li>
+<li>/sys: system 系统硬件信息相关文件</li>
+<li>/tmp: temporary 临时目录，临时存放</li>
+<li>/var ：可变目录，经常需要修改的东西，一般是各种log，日志</li>
 </ul>
-<h1 id="VI-x2F-VIM编辑器"><a href="#VI-x2F-VIM编辑器" class="headerlink" title="VI &#x2F; VIM编辑器"></a>VI &#x2F; VIM编辑器</h1><p>文本编辑器</p>
+<h1 id="VI-x2F-VIM编辑器"><a href="#VI-x2F-VIM编辑器" class="headerlink" title="VI / VIM编辑器"></a>VI / VIM编辑器</h1><p>文本编辑器</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">启动vim编辑器打开文件</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">vim 文件名</span></span><br></pre></td></tr></table></figure></div>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220515093008368.png"
-                      alt="image-20220505104943282"
-                ></p>
-<h2 id="vim编辑器模式"><a href="#vim编辑器模式" class="headerlink" title="vim编辑器模式"></a>vim编辑器模式</h2><p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505091322383.png"
-                      alt="image-20220505091322383"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220515093008368.png" alt="image-20220505104943282"></p>
+<h2 id="vim编辑器模式"><a href="#vim编辑器模式" class="headerlink" title="vim编辑器模式"></a>vim编辑器模式</h2><p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505091322383.png" alt="image-20220505091322383"></p>
 <p>通过<code>vim 文件</code>进入文件后默认是一般模式，能够使用的主要操作：删除复制粘贴</p>
 <p>之后按 i 、a 、o 任意一个进入编辑模式，可以对文本进行编辑，注意，编辑后需要退出编辑模式，进入命令模式使用<code>:write</code>保存编辑的内容</p>
 <p>回退改变可以在一般模式按<code>u</code>便会撤回修改，但是并没有保存，仍然需要到命令模式进行一次保存，才能还原更改</p>
@@ -525,7 +626,7 @@
 <td>不保存强制退出</td>
 </tr>
 <tr>
-<td>&#x2F;要查找的词</td>
+<td>/要查找的词</td>
 <td>按n 查找下一个，按N往上查找</td>
 </tr>
 <tr>
@@ -541,19 +642,19 @@
 <td>关闭行号</td>
 </tr>
 <tr>
-<td>:s&#x2F;old&#x2F;new</td>
+<td>:s/old/new</td>
 <td>替换当前行匹配到的第一个 old 为 new</td>
 </tr>
 <tr>
-<td>:s&#x2F;old&#x2F;new&#x2F;g</td>
+<td>:s/old/new/g</td>
 <td>替换当前行匹配到的所有 old为new</td>
 </tr>
 <tr>
-<td>:%s&#x2F;old&#x2F;new</td>
+<td>:%s/old/new</td>
 <td>替换文档中每一行匹配到的第一个old为new</td>
 </tr>
 <tr>
-<td>:%s&#x2F;old&#x2F;new&#x2F;g</td>
+<td>:%s/old/new/g</td>
 <td>替换文档中匹配到的所有old为new</td>
 </tr>
 </tbody></table>
@@ -577,7 +678,7 @@
 <h2 id="修改静态ip"><a href="#修改静态ip" class="headerlink" title="修改静态ip"></a>修改静态ip</h2><p>ip如果是动态分配的话，每次连接时都需要知道现在的ip到底是多少，十分麻烦，但是如果我们直接静态分配给它一个ip，之后就只用连接静态ip就好了</p>
 <p>在CentOS中可以直接在图形化界面设置里的网络IPv4里修改静态ip</p>
 <p>这里使用控制台修改</p>
-<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">vim /etc/sysconfig/network-scripts/ifcfg-ens33</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">ens33是安装Linux时，显示的网络名称</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">修改 BOOTPROTO=<span class="string">&quot;dhcp&quot;</span> 的 dhcp 改成 static</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">添加如下内容,其中，31这部分要看给虚拟机NAT分配的子网第三段是多少，100正好和Linux的名字linux100对应上，算是好记吧</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">粘贴的快捷键是ctrl+<span class="built_in">shift</span>+v</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">IP地址</span></span><br><span class="line">IPADDR=192.168.31.100</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">网关</span></span><br><span class="line">GATEWAY=192.168.31.2</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">域名解析器</span></span><br><span class="line">DNS1=192.168.31.2</span><br></pre></td></tr></table></figure></div>
+<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">vim /etc/sysconfig/network-scripts/ifcfg-ens33</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">ens33是安装Linux时，显示的网络名称</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">修改 BOOTPROTO=<span class="string">"dhcp"</span> 的 dhcp 改成 static</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">添加如下内容,其中，31这部分要看给虚拟机NAT分配的子网第三段是多少，100正好和Linux的名字linux100对应上，算是好记吧</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">粘贴的快捷键是ctrl+<span class="built_in">shift</span>+v</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">IP地址</span></span><br><span class="line">IPADDR=192.168.31.100</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">网关</span></span><br><span class="line">GATEWAY=192.168.31.2</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">域名解析器</span></span><br><span class="line">DNS1=192.168.31.2</span><br></pre></td></tr></table></figure></div>
 
 <p>DHCP: 动态主机控制协议</p>
 <p>之后重启网络服务</p>
@@ -616,7 +717,7 @@
 
 
 <h1 id="远程登录"><a href="#远程登录" class="headerlink" title="远程登录"></a>远程登录</h1><p>通过ssh进行远程登录</p>
-<div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">ssh root@linux100</span><br><span class="line"></span><br><span class="line"><span class="comment"># 第一次登录会出现如下提示</span></span><br><span class="line"><span class="comment"># The authenticity of host &#x27;linux100(192.168.31.100)&#x27; can&#x27;t be established.</span></span><br><span class="line"><span class="comment"># ECDSA key fingerprint is XXXXXXXXXXXXXXXXXXXXXX</span></span><br><span class="line"><span class="comment"># Are you sure you want to continue connecting (yes/no/[figerprint])?</span></span><br><span class="line"><span class="comment"># 这时打出yes，然后输入密码（输入过程中密码一个字符都不会显示）就能登录进去了</span></span><br><span class="line"><span class="comment"># 之后就相当于进入了Linux的终端界面，操作也一致</span></span><br></pre></td></tr></table></figure></div>
+<div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">ssh root@linux100</span><br><span class="line"></span><br><span class="line"><span class="comment"># 第一次登录会出现如下提示</span></span><br><span class="line"><span class="comment"># The authenticity of host 'linux100(192.168.31.100)' can't be established.</span></span><br><span class="line"><span class="comment"># ECDSA key fingerprint is XXXXXXXXXXXXXXXXXXXXXX</span></span><br><span class="line"><span class="comment"># Are you sure you want to continue connecting (yes/no/[figerprint])?</span></span><br><span class="line"><span class="comment"># 这时打出yes，然后输入密码（输入过程中密码一个字符都不会显示）就能登录进去了</span></span><br><span class="line"><span class="comment"># 之后就相当于进入了Linux的终端界面，操作也一致</span></span><br></pre></td></tr></table></figure></div>
 
 <p>其他远程登录工具：Xshell，SSH Secure Shell 等</p>
 <h1 id="系统管理"><a href="#系统管理" class="headerlink" title="系统管理"></a>系统管理</h1><h2 id="Linux中的进程和服务"><a href="#Linux中的进程和服务" class="headerlink" title="Linux中的进程和服务"></a>Linux中的进程和服务</h2><p>计算机中，一个正在执行的程序或命令，被叫做 “进程” (process)</p>
@@ -630,12 +731,7 @@
 
 
 
-<h2 id="系统运行级别"><a href="#系统运行级别" class="headerlink" title="系统运行级别"></a>系统运行级别</h2><h3 id="Linux运行级别（CentOS-6）"><a href="#Linux运行级别（CentOS-6）" class="headerlink" title="Linux运行级别（CentOS 6）"></a>Linux运行级别（CentOS 6）</h3><p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506202301170.png"
-                      alt="image-20220506202301170"
-                ></p>
+<h2 id="系统运行级别"><a href="#系统运行级别" class="headerlink" title="系统运行级别"></a>系统运行级别</h2><h3 id="Linux运行级别（CentOS-6）"><a href="#Linux运行级别（CentOS-6）" class="headerlink" title="Linux运行级别（CentOS 6）"></a>Linux运行级别（CentOS 6）</h3><p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506202301170.png" alt="image-20220506202301170"></p>
 <p>运行级别1和6用不了</p>
 <p>运行级别1相当于安全模式</p>
 <p>运行级别3就是最小Linux完全体启动（无图形化界面）</p>
@@ -658,12 +754,7 @@
 
 <h2 id="管理服务开机自启"><a href="#管理服务开机自启" class="headerlink" title="管理服务开机自启"></a>管理服务开机自启</h2><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">直接输入回车即可</span></span><br><span class="line">setup</span><br></pre></td></tr></table></figure></div>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506201214193.png"
-                      alt="image-20220506201214193"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506201214193.png" alt="image-20220506201214193"></p>
 <p>在第一个选项里配置各个服务的开机自启，空格键选中</p>
 <p>在命令行中：</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">systemctl list-unit-files</span><br></pre></td></tr></table></figure></div>
@@ -699,7 +790,7 @@
 </tr>
 <tr>
 <td>-r</td>
-<td>-r&#x3D;reboot 重启</td>
+<td>-r=reboot 重启</td>
 </tr>
 </tbody></table>
 <table>
@@ -721,7 +812,7 @@
 <h1 id="常用基本命令"><a href="#常用基本命令" class="headerlink" title="常用基本命令"></a>常用基本命令</h1><h2 id="帮助命令"><a href="#帮助命令" class="headerlink" title="帮助命令"></a>帮助命令</h2><h3 id="man-获得帮助信息"><a href="#man-获得帮助信息" class="headerlink" title="man 获得帮助信息"></a>man 获得帮助信息</h3><p>基本语法:</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">man[命令配置文件] # 获得帮助信息</span><br></pre></td></tr></table></figure></div>
 
-<p>&#x3D;&#x3D;非常好用！还有中文翻译&#x3D;&#x3D;</p>
+<p>==非常好用！还有中文翻译==</p>
 <p>获取内置命令方式</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">man -f 内置命令</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">例如</span></span><br><span class="line">man -f cd</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">三个选项</span></span><br><span class="line">man 1p cd # 1p是三个选项中的一个</span><br></pre></td></tr></table></figure></div>
 
@@ -776,12 +867,12 @@
 <li><code>cat</code>：查看文件内容（看小文件，一般是一页能显示完的）</li>
 <li><code>more</code>：文件内容分屏查看器（看一页显示不完的大文件）</li>
 </ul>
-<h3 id="其它"><a href="#其它" class="headerlink" title="其它"></a>其它</h3><h4 id="echo"><a href="#echo" class="headerlink" title="echo"></a>echo</h4><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">echo</span> [选项] [输出内容]</span></span><br><span class="line"></span><br><span class="line">echo hello word</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello word</span></span><br><span class="line">echo &quot;hello     word&quot;</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello     word</span></span><br></pre></td></tr></table></figure></div>
+<h3 id="其它"><a href="#其它" class="headerlink" title="其它"></a>其它</h3><h4 id="echo"><a href="#echo" class="headerlink" title="echo"></a>echo</h4><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">echo</span> [选项] [输出内容]</span></span><br><span class="line"></span><br><span class="line">echo hello word</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello word</span></span><br><span class="line">echo "hello     word"</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello     word</span></span><br></pre></td></tr></table></figure></div>
 
 <p>选项： <code>-e</code>：支持反斜杠控制的字符转换</p>
-<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">echo -e &quot;hello\nword&quot;</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">word</span></span><br></pre></td></tr></table></figure></div>
+<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">echo -e "hello\nword"</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hello</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">word</span></span><br></pre></td></tr></table></figure></div>
 
-<h4 id="gt-输出重定向和-gt-gt-追加"><a href="#gt-输出重定向和-gt-gt-追加" class="headerlink" title="&gt; 输出重定向和 &gt;&gt; 追加"></a>&gt; 输出重定向和 &gt;&gt; 追加</h4><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">ls -l &gt; 文件 # 列表的内容写入文件中(覆盖写)</span><br><span class="line">ls -al &gt;&gt; 文件 # 列表的内容追加到文件的末尾</span><br><span class="line">cat 文件1 &gt; 文件2 # 将文件1的内容覆盖到文件2</span><br><span class="line">echo &quot;内容&quot; &gt;&gt; 文件</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
+<h4 id="gt-输出重定向和-gt-gt-追加"><a href="#gt-输出重定向和-gt-gt-追加" class="headerlink" title="> 输出重定向和 >> 追加"></a>&gt; 输出重定向和 &gt;&gt; 追加</h4><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">ls -l &gt; 文件 # 列表的内容写入文件中(覆盖写)</span><br><span class="line">ls -al &gt;&gt; 文件 # 列表的内容追加到文件的末尾</span><br><span class="line">cat 文件1 &gt; 文件2 # 将文件1的内容覆盖到文件2</span><br><span class="line">echo "内容" &gt;&gt; 文件</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
 
 <h3 id="监控文件变化"><a href="#监控文件变化" class="headerlink" title="监控文件变化"></a>监控文件变化</h3><p>显示文件前十行内容</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">head 文件名</span><br><span class="line">head -n 20 文件名 # 查看文件20行内容</span><br></pre></td></tr></table></figure></div>
@@ -799,11 +890,11 @@
 
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">history -c # 删除历史记录</span><br></pre></td></tr></table></figure></div>
 
-<h2 id="时间日期"><a href="#时间日期" class="headerlink" title="时间日期"></a>时间日期</h2><h3 id="显示当前时间"><a href="#显示当前时间" class="headerlink" title="显示当前时间"></a>显示当前时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">date # 显示当前时间 年 月 日 周 时 分 秒 时区</span><br><span class="line">date +%Y # 显示当前年份</span><br><span class="line">date +%m # 显示当前月份</span><br><span class="line">date +%d # 显示当前是哪一天</span><br><span class="line">date &quot;+%Y-%m-%d %H:%M:%S&quot; # 显示年月日时分秒</span><br></pre></td></tr></table></figure></div>
+<h2 id="时间日期"><a href="#时间日期" class="headerlink" title="时间日期"></a>时间日期</h2><h3 id="显示当前时间"><a href="#显示当前时间" class="headerlink" title="显示当前时间"></a>显示当前时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">date # 显示当前时间 年 月 日 周 时 分 秒 时区</span><br><span class="line">date +%Y # 显示当前年份</span><br><span class="line">date +%m # 显示当前月份</span><br><span class="line">date +%d # 显示当前是哪一天</span><br><span class="line">date "+%Y-%m-%d %H:%M:%S" # 显示年月日时分秒</span><br></pre></td></tr></table></figure></div>
 
-<h3 id="显示非当前时间"><a href="#显示非当前时间" class="headerlink" title="显示非当前时间"></a>显示非当前时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">date -d &#x27;1 days ago&#x27; # 显示1天前的当前时间</span><br><span class="line">date -d &#x27;-1 days ago&#x27; # 显示一天后的当前时间</span><br></pre></td></tr></table></figure></div>
+<h3 id="显示非当前时间"><a href="#显示非当前时间" class="headerlink" title="显示非当前时间"></a>显示非当前时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">date -d '1 days ago' # 显示1天前的当前时间</span><br><span class="line">date -d '-1 days ago' # 显示一天后的当前时间</span><br></pre></td></tr></table></figure></div>
 
-<h3 id="设置系统时间"><a href="#设置系统时间" class="headerlink" title="设置系统时间"></a>设置系统时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">date -s &quot;2027-06-19 20:00:00&quot; # 设置的可是系统时间啊啊啊啊</span><br></pre></td></tr></table></figure></div>
+<h3 id="设置系统时间"><a href="#设置系统时间" class="headerlink" title="设置系统时间"></a>设置系统时间</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">date -s "2027-06-19 20:00:00" # 设置的可是系统时间啊啊啊啊</span><br></pre></td></tr></table></figure></div>
 
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">以硬件时间为基准，修改系统时间</span></span><br><span class="line">hwclock -s</span><br></pre></td></tr></table></figure></div>
 
@@ -832,12 +923,7 @@
 <li><code>b</code>: 块类型设备文件（硬盘）</li>
 </ul>
 <p>后面九位，三位划分，三组权限</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506201214193.png"
-                      alt="image-20220515093008368"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506201214193.png" alt="image-20220515093008368"></p>
 <ol>
 <li>第1-3位确定属主(该文件的所有者)拥有该文件的权限。–User</li>
 <li>第4-6位确定属组(所有者的同组用户)拥有该文件的权限，–Group</li>
@@ -849,7 +935,7 @@
 <li><code>w</code> write 表示可写，但不可删除，文件夹表示可以修改删除添加其中的文件，以及操作该文件夹</li>
 <li><code>x</code> execute 表示可以被系统执行，文件夹表示可以进入该目录</li>
 </ul>
-<h3 id="修改文件权限"><a href="#修改文件权限" class="headerlink" title="修改文件权限"></a>修改文件权限</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">chmod [&#123;ugoa&#125;&#123;+-=&#125;&#123;rwx&#125;] 文件或目录</span><br></pre></td></tr></table></figure></div>
+<h3 id="修改文件权限"><a href="#修改文件权限" class="headerlink" title="修改文件权限"></a>修改文件权限</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">chmod [{ugoa}{+-=}{rwx}] 文件或目录</span><br></pre></td></tr></table></figure></div>
 
 <p>u g o a 分别代表属主权限、属组权限、其他用户权限、所有权限</p>
 <p>+ 增加权限 - 删除权限 = 权赋值</p>
@@ -858,15 +944,15 @@
 <p> 第二种方法</p>
 <p><code>chmod 421 文件或目录</code>u仅开启r权限，g仅开启w权限，o仅开启x权限</p>
 <p><code>chmod -R 777 目录</code>开启文件夹及文件夹下所有文件的所有权限</p>
-<p>rwx&#x3D;4+2+1&#x3D;7</p>
+<p>rwx=4+2+1=7</p>
 <ul>
-<li>x&#x3D;1</li>
-<li>w&#x3D;2</li>
-<li>wx&#x3D;3</li>
-<li>r&#x3D;4</li>
-<li>rx&#x3D;5</li>
-<li>rw&#x3D;6</li>
-<li>rwx&#x3D;7</li>
+<li>x=1</li>
+<li>w=2</li>
+<li>wx=3</li>
+<li>r=4</li>
+<li>rx=5</li>
+<li>rw=6</li>
+<li>rwx=7</li>
 </ul>
 <h3 id="更改文件所有者"><a href="#更改文件所有者" class="headerlink" title="更改文件所有者"></a>更改文件所有者</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">chown 选项 最终用户 文件或目录</span><br></pre></td></tr></table></figure></div>
 
@@ -895,7 +981,7 @@
 <td>按照指定文件大小查找文件，b块(512字节),c字节,w字(2字节),k,M,G</td>
 </tr>
 </tbody></table>
-<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">find /home -name &quot;*.txt&quot;</span><br><span class="line">find /test -user tony</span><br><span class="line">find /home -size +204800 #在home目录下查找大于200M的文件（+n大于 -n小于 n等于）</span><br></pre></td></tr></table></figure></div>
+<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">find /home -name "*.txt"</span><br><span class="line">find /test -user tony</span><br><span class="line">find /home -size +204800 #在home目录下查找大于200M的文件（+n大于 -n小于 n等于）</span><br></pre></td></tr></table></figure></div>
 
 <h3 id="locate快速定位文件路径"><a href="#locate快速定位文件路径" class="headerlink" title="locate快速定位文件路径"></a>locate快速定位文件路径</h3><p>由于 locate 指令基于数据库进行查询， 所以第一次运行前， 必须使用 updatedb 指令创建 locate 数据库。  </p>
 <p>查询文件夹</p>
@@ -1004,7 +1090,7 @@
 <td>只显示总和</td>
 </tr>
 <tr>
-<td>–max-depth&#x3D;n</td>
+<td>–max-depth=n</td>
 <td>指定统计子目录的深度为第 n 层</td>
 </tr>
 </tbody></table>
@@ -1038,7 +1124,7 @@
 <td>查看详细的设备挂载情况， 显示文件系统信息</td>
 </tr>
 </tbody></table>
-<h3 id="mount-x2F-unmount-挂载-x2F-卸载"><a href="#mount-x2F-unmount-挂载-x2F-卸载" class="headerlink" title="mount&#x2F;unmount 挂载&#x2F;卸载"></a>mount&#x2F;unmount 挂载&#x2F;卸载</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">mount [-t vfstype] [-o options] device dir #（功能描述： 挂载设备）</span><br><span class="line">umount 设备文件名或挂载点 #（功能描述： 卸载设备）</span><br></pre></td></tr></table></figure></div>
+<h3 id="mount-x2F-unmount-挂载-x2F-卸载"><a href="#mount-x2F-unmount-挂载-x2F-卸载" class="headerlink" title="mount/unmount 挂载/卸载"></a>mount/unmount 挂载/卸载</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">mount [-t vfstype] [-o options] device dir #（功能描述： 挂载设备）</span><br><span class="line">umount 设备文件名或挂载点 #（功能描述： 卸载设备）</span><br></pre></td></tr></table></figure></div>
 
 <table>
 <thead>
@@ -1049,11 +1135,11 @@
 </thead>
 <tbody><tr>
 <td>-t vfstype</td>
-<td>指定文件系统的类型， 通常不必指定。 mount 会自动选择正确的类 型。 <br />常用类型有： <br />光盘或光盘镜像： iso9660 <br />DOS fat16 文件系统： msdos <br />Windows 9x fat32 文件系统： vfat <br />Windows NT ntfs 文件系统： ntfs <br />Mount Windows 文件网络共享： smbfs<br /> UNIX(LINUX) 文件网络共享： nfs</td>
+<td>指定文件系统的类型， 通常不必指定。 mount 会自动选择正确的类 型。 <br>常用类型有： <br>光盘或光盘镜像： iso9660 <br>DOS fat16 文件系统： msdos <br>Windows 9x fat32 文件系统： vfat <br>Windows NT ntfs 文件系统： ntfs <br>Mount Windows 文件网络共享： smbfs<br> UNIX(LINUX) 文件网络共享： nfs</td>
 </tr>
 <tr>
 <td>-o options</td>
-<td>主要用来描述设备或档案的挂接方式。<br /> 常用的参数有：<br /> loop： 用来把一个文件当成硬盘分区挂接上系统 <br /> ro： 采用只读方式挂接设备 rw： 采用读写方式挂接设备<br /> iocharset： 指定访问文件系统所用字符集</td>
+<td>主要用来描述设备或档案的挂接方式。<br> 常用的参数有：<br> loop： 用来把一个文件当成硬盘分区挂接上系统 <br> ro： 采用只读方式挂接设备 rw： 采用读写方式挂接设备<br> iocharset： 指定访问文件系统所用字符集</td>
 </tr>
 <tr>
 <td>device</td>
@@ -1069,12 +1155,7 @@
 <p>设置开机自动挂载</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">vim /etc/fstab</span><br></pre></td></tr></table></figure></div>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505104943282.png"
-                      alt="image-20220515114739938"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505104943282.png" alt="image-20220515114739938"></p>
 <h3 id="fdisk-分区"><a href="#fdisk-分区" class="headerlink" title="fdisk 分区"></a>fdisk 分区</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">查看当前磁盘分区情况</span></span><br><span class="line">fdisk -l</span><br></pre></td></tr></table></figure></div>
 
 <p>第一步：添加新硬盘，如果是虚拟机，在虚拟机设置里添加新硬盘即可</p>
@@ -1096,12 +1177,7 @@
 <p>第五步，实现开机自动挂载</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">vim /etc/fstab</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">在最后面添加一行，分别为 分区地址 挂载地址 分区格式 default 0 0</span></span><br></pre></td></tr></table></figure></div>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20221109145830578.png"
-                      alt="image-20221109145830578"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20221109145830578.png" alt="image-20221109145830578"></p>
 <h3 id="磁盘限额"><a href="#磁盘限额" class="headerlink" title="磁盘限额"></a>磁盘限额</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">开启磁盘空间限制</span></span><br><span class="line">quotaon</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">执行quotaon指令可开启用户和群组的空间限制，各分区的文件系统根目录必须有quota.user和quota.group配置文件。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">格式: quotaon [-aguv][文件系统..]</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-a 开启在/ect/fstab文件里，有加入quota设置的分区的空间限制。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-g 开启群组的磁盘空间限制。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-u 开启用户的磁盘空间限制。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-v 显示指令指令执行过程。</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">关闭磁盘空间限制</span></span><br><span class="line">quotaoff</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">执行quotaoff指令可关闭用户和群组的磁盘空间限制</span></span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">格式: quotaoff [-aguv][文件系统..]</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-a 关闭在/etc/fstab文件里，有加入quota设置的分区的空间限制</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-g 关闭群组的磁盘空间限制。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-u 关闭用户的磁盘空间限制。</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-v 显示指令执行过程</span></span><br></pre></td></tr></table></figure></div>
 
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">自检测并创建用户（组）磁盘配额文件</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">quotacheck</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-a 扫描/etc/mtab 文件中所有挂载的文件系统</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-c 忽略现有的配置文件</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-u 计算每个用户占用的空间，创建quota.user</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-g 计算每个用户组占用的空间,创建quota.group</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">-v 互动模式</span></span><br></pre></td></tr></table></figure></div>
@@ -1112,12 +1188,7 @@
 
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">先挂载分区</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">临时挂载</span></span><br><span class="line">mount -o remount,usrquota /web</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">启动自动挂载，修改/etc/fstab</span></span><br><span class="line">/dev/sdb1 /web ext3 defaults,usrquota 0 0</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">创建配额文件</span></span><br><span class="line">quotacheck -cvua</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">开启磁盘配额功能</span></span><br><span class="line">quotaon /web</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">为用户进行限制</span></span><br><span class="line">edquota 用户名</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">blocks - 限制空间大小</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">inodes - 限制文件数目</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">soft 不出错，但提醒超出</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">hard - 硬限制，不可超出</span></span><br></pre></td></tr></table></figure></div>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20221109161011262.png"
-                      alt="image-20221109161011262"
-                >修改用户的硬盘限额为100M</p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20221109161011262.png" alt="image-20221109161011262">修改用户的硬盘限额为100M</p>
 <h2 id="进程管理"><a href="#进程管理" class="headerlink" title="进程管理"></a>进程管理</h2><h3 id="查看当前系统进程"><a href="#查看当前系统进程" class="headerlink" title="查看当前系统进程"></a>查看当前系统进程</h3><p>ps ： process status 进程状态</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">ps # 查看当前系统进程</span><br><span class="line">ps aux | grep XXX  # 查看系统中的所有进程</span><br><span class="line">ps -ef | grep XXX  # 查看子父进程之间的关系</span><br></pre></td></tr></table></figure></div>
 
@@ -1154,10 +1225,10 @@
 </tr>
 </tbody></table>
 <blockquote>
-<p>ps aux 显示信息说明<br>USER： 该进程是由哪个用户产生的<br>PID： 进程的 ID 号<br>%CPU： 该进程占用 CPU 资源的百分比， 占用越高， 进程越耗费资源；<br>%MEM： 该进程占用物理内存的百分比， 占用越高， 进程越耗费资源；<br>VSZ： 该进程占用虚拟内存的大小， 单位 KB；<br>RSS： 该进程占用实际物理内存的大小， 单位 KB；<br>TTY： 该进程是在哪个终端中运行的。 对于 CentOS 来说， tty1 是图形化终端，<br>tty2-tty6 是本地的字符界面终端。 pts&#x2F;0-255 代表虚拟终端。<br>STAT： 进程状态。 常见的状态有： R： 运行状态、 S： 睡眠状态、 T： 暂停状态、<br>Z： 僵尸状态、 s： 包含子进程、 l： 多线程、 +： 前台显示<br>START： 该进程的启动时间  TIME： 该进程占用 CPU 的运算时间， 注意不是系统时间<br>COMMAND： 产生此进程的命令名  </p>
+<p>ps aux 显示信息说明<br>USER： 该进程是由哪个用户产生的<br>PID： 进程的 ID 号<br>%CPU： 该进程占用 CPU 资源的百分比， 占用越高， 进程越耗费资源；<br>%MEM： 该进程占用物理内存的百分比， 占用越高， 进程越耗费资源；<br>VSZ： 该进程占用虚拟内存的大小， 单位 KB；<br>RSS： 该进程占用实际物理内存的大小， 单位 KB；<br>TTY： 该进程是在哪个终端中运行的。 对于 CentOS 来说， tty1 是图形化终端，<br>tty2-tty6 是本地的字符界面终端。 pts/0-255 代表虚拟终端。<br>STAT： 进程状态。 常见的状态有： R： 运行状态、 S： 睡眠状态、 T： 暂停状态、<br>Z： 僵尸状态、 s： 包含子进程、 l： 多线程、 +： 前台显示<br>START： 该进程的启动时间  TIME： 该进程占用 CPU 的运算时间， 注意不是系统时间<br>COMMAND： 产生此进程的命令名  </p>
 </blockquote>
 <blockquote>
-<p>ps -ef 显示信息说明<br>UID： 用户 ID<br>PID： 进程 ID<br>PPID： 父进程 ID<br>C： CPU 用于计算执行优先级的因子。 数值越大， 表明进程是 CPU 密集型运算，<br>执行优先级会降低； 数值越小， 表明进程是 I&#x2F;O 密集型运算， 执行优先级会提高<br>STIME： 进程启动的时间<br>TTY： 完整的终端名称<br>TIME： CPU 时间<br>CMD： 启动进程所用的命令和参数  </p>
+<p>ps -ef 显示信息说明<br>UID： 用户 ID<br>PID： 进程 ID<br>PPID： 父进程 ID<br>C： CPU 用于计算执行优先级的因子。 数值越大， 表明进程是 CPU 密集型运算，<br>执行优先级会降低； 数值越小， 表明进程是 I/O 密集型运算， 执行优先级会提高<br>STIME： 进程启动的时间<br>TTY： 完整的终端名称<br>TIME： CPU 时间<br>CMD： 启动进程所用的命令和参数  </p>
 </blockquote>
 <h3 id="pstree-查看进程树"><a href="#pstree-查看进程树" class="headerlink" title="pstree 查看进程树"></a>pstree 查看进程树</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pstree [选项]</span><br></pre></td></tr></table></figure></div>
 
@@ -1346,8 +1417,8 @@
 <td>代表连续的时间范围。 比如“0 5 * * 1-6 命令”， 代表在 周一到周六的凌晨 5 点 0 分执行命令</td>
 </tr>
 <tr>
-<td>*&#x2F;n</td>
-<td>代表每隔多久执行一次。 比如“*&#x2F;10 * * * * 命令”， 代 表每隔 10 分钟就执行一遍命令</td>
+<td>*/n</td>
+<td>代表每隔多久执行一次。 比如“*/10 * * * * 命令”， 代 表每隔 10 分钟就执行一遍命令</td>
 </tr>
 </tbody></table>
 <p>（3） 特定时间执行命令<br>表 7-44</p>
@@ -1375,7 +1446,7 @@
 <td>每周一到周五的凌晨 4 点 40 分执行命令</td>
 </tr>
 <tr>
-<td>*&#x2F;10 4 * * * 命令</td>
+<td>*/10 4 * * * 命令</td>
 <td>每天的凌晨 4 点， 每隔 10 分钟执行一次命令</td>
 </tr>
 <tr>
@@ -1383,8 +1454,8 @@
 <td>每月 1 号和 15 号， 每周 1 的 0 点 0 分都会执行命令。 注 意： 星期几和几号最好不要同时出现， 因为他们定义的都 是天。 非常容易让管理员混乱</td>
 </tr>
 </tbody></table>
-<p>（1） 每隔 1 分钟， 向&#x2F;root&#x2F;hello.txt 文件中添加一个 hello,word</p>
-<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">*/1 * * * * echo &quot;hello,word&quot; &gt;&gt; /root/hello.txt  </span><br></pre></td></tr></table></figure></div>
+<p>（1） 每隔 1 分钟， 向/root/hello.txt 文件中添加一个 hello,word</p>
+<div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">*/1 * * * * echo "hello,word" &gt;&gt; /root/hello.txt  </span><br></pre></td></tr></table></figure></div>
 
 <h2 id="软件包管理"><a href="#软件包管理" class="headerlink" title="软件包管理"></a>软件包管理</h2><h3 id="RPM"><a href="#RPM" class="headerlink" title="RPM"></a>RPM</h3><p>RedHat Package Manager</p>
 <p>RPM包的名称格式为</p>
@@ -1503,12 +1574,7 @@
 
 <h1 id="使用gcc编译"><a href="#使用gcc编译" class="headerlink" title="使用gcc编译"></a>使用gcc编译</h1><p>使用一个经典的hello world来说明如何使用gcc进行编译：</p>
 <h3 id="2-3-1-编辑c源文件"><a href="#2-3-1-编辑c源文件" class="headerlink" title="2.3.1.编辑c源文件"></a>2.3.1.编辑c源文件</h3><p>使用vim编辑hello.c：</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205154906588.png"
-                      alt="img"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205154906588.png" alt="img"></p>
 <p>细心的小伙伴会发现，在windows下main函数里都是int main(void)，然而这里却变成了int main(int argc, char *argv[])，首先根据C语言的语法，括号里的是main函数的参数，但因为windows下是使用图形化界面的，所以main函数一般是void，表示参数为空，但是Linux下都是使用命令行的，在执行可执行程序的时候可以给main函数传入参数，所以为了接收参数，写为这样的形式。</p>
 <ul>
 <li>第一个参数argc表示传入main函数的参数，这个值往往是不确定的，所以这个值在执行的时候不需要用户指定，由系统自动给定；</li>
@@ -1516,40 +1582,15 @@
 </ul>
 <p>特别注意的是：文件名本身也是一个参数！！！</p>
 <h3 id="2-3-2-预处理"><a href="#2-3-2-预处理" class="headerlink" title="2.3.2.预处理"></a>2.3.2.预处理</h3><p>使用<code>gcc -E 源文件</code>对源文件进行预处理，<code>-E</code>参数表示gcc在预处理之后停止编译，为了方便查看预处理的文件，使用<code>-o 生成的文件名</code>指明生成的文件名，所以使用命令：<code>gcc -E hello.c -o hello.i</code>：</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205151353560.png"
-                      alt="img"
-                >执行指令后可以看到<code>hello.c</code>源文件进行了预处理，查看<code>hello.i</code>，第一行<code>#include &lt;stdio.h&gt;</code>被替换为<code>stdio.h</code>文件中的内容，其它内容没有变，也没有生成别的文件。</p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205151353560.png" alt="img">执行指令后可以看到<code>hello.c</code>源文件进行了预处理，查看<code>hello.i</code>，第一行<code>#include &lt;stdio.h&gt;</code>被替换为<code>stdio.h</code>文件中的内容，其它内容没有变，也没有生成别的文件。</p>
 <h3 id="2-3-3-编译预处理的文件，生成汇编文件"><a href="#2-3-3-编译预处理的文件，生成汇编文件" class="headerlink" title="2.3.3.编译预处理的文件，生成汇编文件"></a>2.3.3.编译预处理的文件，生成汇编文件</h3><p>使用<code>gcc -S 预处理后的文件</code>对预处理后的文件进行编译，并生成汇编文件<code>hello.s</code>，<code>-S</code>参数表示只进行编译而不进行汇编，只生成汇编文件，所以使用命令：<code>gcc -S hello.i -o hello.s</code></p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205151814489.png"
-                      alt="img"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205151814489.png" alt="img"></p>
 <h3 id="2-3-4-汇编生成的汇编文件，生成目标文件"><a href="#2-3-4-汇编生成的汇编文件，生成目标文件" class="headerlink" title="2.3.4. 汇编生成的汇编文件，生成目标文件"></a>2.3.4. 汇编生成的汇编文件，生成目标文件</h3><p>使用参数<code>-c</code>将汇编代码进行<strong>汇编编译</strong>，生成二进制目标文件，使用命令<code>gcc -c hello.s -o hello.o</code>：</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205152249206.png"
-                      alt="img"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205152249206.png" alt="img"></p>
 <h3 id="2-3-5-链接所有的文件及库文件，生成可执行程序"><a href="#2-3-5-链接所有的文件及库文件，生成可执行程序" class="headerlink" title="2.3.5. 链接所有的文件及库文件，生成可执行程序"></a>2.3.5. 链接所有的文件及库文件，生成可执行程序</h3><p>注意上一步中生成的二进制目标文件只是单个源文件对应的目标文件，不是可执行程序，这个文件中还使用了标准库stdio，所以还需要将库依赖文件进行链接，生成可执行程序（默认文件名a.out），使用命令<code>gcc hello.o -o hello</code>：</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205152718977.png"
-                      alt="img"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205152718977.png" alt="img"></p>
 <h3 id="2-3-6-执行可执行程序（注意main参数）"><a href="#2-3-6-执行可执行程序（注意main参数）" class="headerlink" title="2.3.6. 执行可执行程序（注意main参数）"></a>2.3.6. 执行可执行程序（注意main参数）</h3><p>因为之前编写程序的时候我们是将 main函数传入的第一个字符串参数打印，所以在执行的时候要传入参数，使用命令<code>./hello hello,world</code>：</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205153505412.png"
-                      alt="img"
-                ></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/20181205153505412.png" alt="img"></p>
 <p>来简单总结一下上面的这些步骤及gcc参数的含义：</p>
 <table>
 <thead>
@@ -1604,6 +1645,10 @@
                             <a href="/tags/Linux/">#Linux</a>&nbsp;
                         </li>
                     
+                        <li class="tag-item">
+                            <a href="/tags/%E5%90%8E%E7%AB%AF/">#后端</a>&nbsp;
+                        </li>
+                    
                 </ul>
             
 
@@ -1629,6 +1674,63 @@
                 </div>
             
 
+            
+                <div class="comment-container">
+                    <div class="comments-container">
+    <div id="comment-anchor"></div>
+    <div class="comment-area-title">
+        <i class="fa-solid fa-comments">&nbsp;Comments</i>
+    </div>
+    
+
+        
+            
+    <div id="gitalk-container"></div>
+    <script data-pjax
+            src="//cdn.jsdelivr.net/npm/gitalk/dist/gitalk.min.js"></script>
+    <script data-pjax>
+
+        function loadGitalk() {
+            let __gitalk__pathname = decodeURI(location.pathname);
+            const __gitalk__pathnameLength = __gitalk__pathname.length;
+            const __gitalk__pathnameMaxLength = 50;
+            if (__gitalk__pathnameLength > __gitalk__pathnameMaxLength) {
+                __gitalk__pathname = __gitalk__pathname.substring(0, __gitalk__pathnameMaxLength - 3) + '...';
+            }
+
+            try {
+                Gitalk && new Gitalk({
+                    clientID: '2a2e6fe418bd6627fe75',
+                    clientSecret: 'b4919219747b2b39e8b60a79eea77ede3965d33f',
+                    repo: 'BlogComment',
+                    owner: 'RiZhiZhaoYi',
+                    admin: ['RiZhiZhaoYi'],
+                    id: __gitalk__pathname,
+                    language: 'en'
+                }).render('gitalk-container');
+
+            } catch (e) {
+                window.Gitalk = null;
+            }
+        }
+
+        if ('true') {
+            const loadGitalkTimeout = setTimeout(() => {
+                loadGitalk();
+                clearTimeout(loadGitalkTimeout);
+            }, 1000);
+        } else {
+            window.addEventListener('DOMContentLoaded', loadGitalk);
+        }
+    </script>
+
+
+
+        
+    
+</div>
+
+                </div>
             
         </div>
 
@@ -1725,6 +1827,10 @@
         
 
         <!-- go comment -->
+        
+            <li class="go-comment">
+                <i class="fa-regular fa-comments"></i>
+            </li>
         
     </ul>
 </div>
