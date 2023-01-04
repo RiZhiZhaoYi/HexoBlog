@@ -415,7 +415,16 @@ mjx-container[display="true"] + br {
             
 
             <div class="article-content markdown-body">
-                <h1 id="Linux文件系统"><a href="#Linux文件系统" class="headerlink" title="Linux文件系统"></a>Linux文件系统</h1><p>一切皆文件</p>
+                <div class="wg">
+  <div class="t">
+    提示
+  </div>
+  <div class="c">
+    该页面的图片均使用github存储，可能会出现加载不出来的情况！
+  </div>
+</div>
+
+<h1 id="Linux文件系统"><a href="#Linux文件系统" class="headerlink" title="Linux文件系统"></a>Linux文件系统</h1><p>一切皆文件</p>
 <p>就连硬件设备也是作为文件出现</p>
 <h2 id="Linux目录结构"><a href="#Linux目录结构" class="headerlink" title="Linux目录结构"></a>Linux目录结构</h2><p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220504182112581.png" alt="image-20220504182112581"></p>
 <h2 id="Linux目录作用"><a href="#Linux目录作用" class="headerlink" title="Linux目录作用"></a>Linux目录作用</h2><ul>
@@ -442,7 +451,7 @@ mjx-container[display="true"] + br {
 <h1 id="VI-x2F-VIM编辑器"><a href="#VI-x2F-VIM编辑器" class="headerlink" title="VI / VIM编辑器"></a>VI / VIM编辑器</h1><p>文本编辑器</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">启动vim编辑器打开文件</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">vim 文件名</span></span><br></pre></td></tr></table></figure></div>
 
-<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220515093008368.png" alt="image-20220505104943282"></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505104943282.png" alt="image-20220505104943282"></p>
 <h2 id="vim编辑器模式"><a href="#vim编辑器模式" class="headerlink" title="vim编辑器模式"></a>vim编辑器模式</h2><p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505091322383.png" alt="image-20220505091322383"></p>
 <p>通过<code>vim 文件</code>进入文件后默认是一般模式，能够使用的主要操作：删除复制粘贴</p>
 <p>之后按 i 、a 、o 任意一个进入编辑模式，可以对文本进行编辑，注意，编辑后需要退出编辑模式，进入命令模式使用<code>:write</code>保存编辑的内容</p>
@@ -919,7 +928,7 @@ mjx-container[display="true"] + br {
 <li><code>b</code>: 块类型设备文件（硬盘）</li>
 </ul>
 <p>后面九位，三位划分，三组权限</p>
-<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220506201214193.png" alt="image-20220515093008368"></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220515093008368.png" alt="image-20220515093008368"></p>
 <ol>
 <li>第1-3位确定属主(该文件的所有者)拥有该文件的权限。–User</li>
 <li>第4-6位确定属组(所有者的同组用户)拥有该文件的权限，–Group</li>
@@ -1151,7 +1160,7 @@ mjx-container[display="true"] + br {
 <p>设置开机自动挂载</p>
 <div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">vim /etc/fstab</span><br></pre></td></tr></table></figure></div>
 
-<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220505104943282.png" alt="image-20220515114739938"></p>
+<p><img lazyload="" src="/images/loading.svg" data-src="https://raw.githubusercontent.com/RiZhiZhaoYi/notesImage/main/img/image-20220515114739938.png" alt="image-20220515114739938"></p>
 <h3 id="fdisk-分区"><a href="#fdisk-分区" class="headerlink" title="fdisk 分区"></a>fdisk 分区</h3><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">查看当前磁盘分区情况</span></span><br><span class="line">fdisk -l</span><br></pre></td></tr></table></figure></div>
 
 <p>第一步：添加新硬盘，如果是虚拟机，在虚拟机设置里添加新硬盘即可</p>
