@@ -3218,19 +3218,19 @@ pre .deletion {
 }
 @media (prefers-color-scheme: light) {
   .first-screen-container {
-    background: url("https://s1.ax1x.com/2023/01/02/pSP08I0.png") center center/cover no-repeat !important;
+    background: url("https://s1.ax1x.com/2023/01/04/pSFShLV.jpg") center center/cover no-repeat !important;
   }
 }
 @media (prefers-color-scheme: dark) {
   .first-screen-container {
-    background: url("https://s1.ax1x.com/2023/01/02/pSP08I0.png") center center/cover no-repeat !important;
+    background: url("https://s1.ax1x.com/2023/01/04/pSFShLV.jpg") center center/cover no-repeat !important;
   }
 }
 .light-mode .first-screen-container {
-  background: url("https://s1.ax1x.com/2023/01/02/pSP08I0.png") center center/cover no-repeat !important;
+  background: url("https://s1.ax1x.com/2023/01/04/pSFShLV.jpg") center center/cover no-repeat !important;
 }
 .dark-mode .first-screen-container {
-  background: url("https://s1.ax1x.com/2023/01/02/pSP08I0.png") center center/cover no-repeat !important;
+  background: url("https://s1.ax1x.com/2023/01/04/pSFShLV.jpg") center center/cover no-repeat !important;
 }
 .image-viewer-container {
   position: fixed;
