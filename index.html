@@ -175,14 +175,100 @@ mjx-container[display="true"] + br {
 <main class="page-container">
 
     
-        <div class="first-screen-container flex-center">
-    <div class="content flex-center">
-        <div class="description fade-in-down-animation">
-          RZZY's Blog
-        </div>
-        
-    </div>
-</div>
+        $first-screen-font-size = 2rem
+$first-screen-icon-size = 1.6rem
+
+
+.first-screen-container {
+  font-family "Optima Bold", sans-serif
+  position relative
+  box-sizing border-box
+  width 100%
+  min-height 100vh
+  overflow hidden
+  background url($first-screen-img) center center / cover no-repeat
+  background-size cover
+  will-change transform
+
+
+
+  +redefine-tablet() {
+    background-position-y $header-height * 0.9
+  }
+
+  +redefine-mobile() {
+    background-position-y $header-height * 0.8
+  }
+
+  .content {
+    position relative
+    box-sizing border-box
+    min-width 80vh
+    min-height 90vh
+
+    .description {
+      font-weight bold
+      font-size $first-screen-font-size
+      line-height 1.8
+      text-align center
+      color var(--first-screen-text-color)
+
+
+      +redefine-tablet() {
+        font-size $first-screen-font-size * 0.9
+      }
+    }
+
+
+    .s-icon-list {
+      position absolute
+      bottom 0
+      font-size $first-screen-icon-size
+      text-align center
+
+      +redefine-tablet() {
+        font-size $first-screen-icon-size * 0.9
+      }
+
+      .s-icon-item {
+        margin-right 20px
+        cursor pointer
+        line-height 2
+        color #FFF
+
+        &:last-child {
+          margin-right 0
+        }
+
+      }
+
+    }
+  }
+}
+
+@media (prefers-color-scheme light) {
+  .first-screen-container {
+    background url($first-screen-img-light) center center / cover no-repeat !important
+  }
+}
+
+@media (prefers-color-scheme dark) {
+  .first-screen-container {
+    background url($first-screen-img-dark) center center / cover no-repeat !important
+  }
+}
+
+.light-mode{
+  .first-screen-container {
+    background url($first-screen-img-light) center center / cover no-repeat !important
+  }
+}
+
+.dark-mode{
+  .first-screen-container {
+    background url($first-screen-img-dark) center center / cover no-repeat !important
+  }
+}
 
     
 
@@ -360,6 +446,50 @@ mjx-container[display="true"] + br {
                 
                     <div class="home-content-container fade-in-down-animation">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                <h3 class="home-article-title">
+                    <a href="/2023/01/05/hexo+vercel%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/">
+                        hexo+vercel个人博客搭建
+                    </a>
+                </h3>
+
+                <div class="home-article-content markdown-body">
+                    
+                        注意本文默认为Windows操作系统，且会去安装主题，如果不需要安装主题，可以直接到hexo官方文档-建站
+安装Hexo
+前提：1.Node.js	Node.js版本限制2.Git没有的话百度安装一下这两个东西，最好直接下载最新版本的
+
+首先安装 h...
+                    
+                </div>
+
+                <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Thu Jan 05 2023 16:11:48 GMT+0800">2023-01-05</span></span>
+        
+            <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/categories/default/">default</a>&nbsp;
+                        </li>
+                    
+                    
+                </ul>
+            </span>
+        
+        
+    </div>
+
+    <a href="/2023/01/05/hexo+vercel%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+            </li>
         
             <li class="home-article-item">
 
