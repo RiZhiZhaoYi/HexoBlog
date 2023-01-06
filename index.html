@@ -36,10 +36,13 @@
     
 <link rel="stylesheet" href="/css/css2.css">
 
+
+    
+
     <script id="hexo-configurations">
     let REDEFINE = window.REDEFINE || {};
     REDEFINE.hexo_config = {"hostname":"example.com","root":"/","language":"en","path":"search.json"};
-    REDEFINE.theme_config = {"toc":{"enable":true,"number":true,"expand_all":false,"init_open":true},"style":{"primary_color":"#005080","avatar":"/images/avatar.svg","favicon":"/images/logo.ico","article_img_align":"center","right_side_width":"210px","content_max_width":"1000px","nav_color":{"left":"#f78736","right":"#367df7","transparency":35},"hover":{"shadow":true,"scale":false},"first_screen":{"enable":true,"background_image":{"light":"https://s1.ax1x.com/2023/01/04/pSFLmqg.jpg","dark":"https://s1.ax1x.com/2023/01/04/pSFLuZQ.jpg"},"title_color":{"light":"#fff","dark":"#d1d1b6"},"description":"RZZY's Blog"},"scroll":{"progress_bar":{"enable":true},"percent":{"enable":false}}},"local_search":{"enable":true,"preload":true},"code_block":{"copy":true,"style":"mac"},"pjax":{"enable":true},"lazyload":{"enable":true},"version":"0.4.6","friend_links":{"columns":2}};
+    REDEFINE.theme_config = {"toc":{"enable":true,"number":false,"expand_all":true,"init_open":true},"style":{"primary_color":"#005080","avatar":"/images/avatar.svg","favicon":"/images/logo.ico","article_img_align":"center","right_side_width":"210px","content_max_width":"1000px","nav_color":{"left":"#f78736","right":"#367df7","transparency":35},"hover":{"shadow":true,"scale":false},"first_screen":{"enable":true,"background_image":{"light":"https://s1.ax1x.com/2023/01/04/pSFLmqg.jpg","dark":"https://s1.ax1x.com/2023/01/04/pSFLuZQ.jpg"},"title_color":{"light":"#fff","dark":"#d1d1b6"},"description":"RZZY's Blog"},"scroll":{"progress_bar":{"enable":true},"percent":{"enable":false}}},"local_search":{"enable":true,"preload":true},"code_block":{"copy":true,"style":"mac"},"pjax":{"enable":true},"lazyload":{"enable":true},"version":"0.5.1","friend_links":{"columns":2}};
     REDEFINE.language_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
   </script>
 <meta name="generator" content="Hexo 6.3.0"><style>mjx-container[jax="SVG"] {
@@ -204,65 +207,97 @@ mjx-container[display="true"] + br {
             <div class="pc">
                 <ul class="menu-list">
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="active" 
-                                href="/" >
-                                
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="active" 
+                                    href="/" >
                                     
-                                        <i class="fa-regular fa-house"></i>
+                                        
+                                            <i class="fa-regular fa-house"></i>
+                                        
+                                        HOME
                                     
-                                    HOME
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                            </li>
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/archives" >
-                                
+                        
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="has-dropdown" 
+                                    href="javascript:void(0);">
                                     
-                                        <i class="fa-regular fa-archive"></i>
+                                        
+                                            <i class="fa-regular fa-book"></i>
+                                        
+                                        ARTICLE&nbsp;<i class="fa-solid fa-chevron-down"></i>
                                     
-                                    ARCHIVES
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                                    <ul class="sub-menu">
+                                    
+                                        <li>
+                                        <a href="/archives">ARCHIVES
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/categories">CATEGORIES
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/tags">TAGS
+                                        </a>
+                                        </li>
+                                    
+                                    </ul>
+                                
+                            </li>
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/categories" >
-                                
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="has-dropdown" 
+                                    href="javascript:void(0);">
                                     
-                                        <i class="fa-regular fa-planet-ringed"></i>
+                                        
+                                            <i class="fa-regular fa-user"></i>
+                                        
+                                        ABOUT&nbsp;<i class="fa-solid fa-chevron-down"></i>
                                     
-                                    CATEGORIES
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
-                    
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/tags" >
-                                
+                                    <ul class="sub-menu">
                                     
-                                        <i class="fa-regular fa-tags"></i>
+                                        <li>
+                                        <a href="/about">ME
+                                        </a>
+                                        </li>
                                     
-                                    TAGS
+                                        <li>
+                                        <a target="_blank" rel="noopener" href="https://github.com/RiZhiZhaoYi">GITHUB
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a target="_blank" rel="noopener" href="https://www.rzzy.fun">BLOG
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/links">LINKS
+                                        </a>
+                                        </li>
+                                    
+                                    </ul>
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                            </li>
                     
                     
                         <li class="menu-item search search-popup-trigger">
@@ -287,62 +322,85 @@ mjx-container[display="true"] + br {
     <div class="header-drawer">
         <ul class="drawer-menu-list">
             
-                <li class="drawer-menu-item flex-center">
-                    <a class="active" 
-                       href="/" >
-                         
-                            
-                                <i class="fa-regular fa-house"></i>
-                            
-                            HOME
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
+                    <li class="drawer-menu-item flex-center">
+                        <a class="active" 
+                        href="/" >
+                             
+                                
+                                    <i class="fa-regular fa-house"></i>
+                                
+                                HOME
+                            
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                    
             
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/archives" >
-                         
-                            
-                                <i class="fa-regular fa-archive"></i>
-                            
-                            ARCHIVES
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
-            
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/categories" >
-                         
-                            
-                                <i class="fa-regular fa-planet-ringed"></i>
-                            
-                            CATEGORIES
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
-            
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/tags" >
-                         
+                    <li class="drawer-menu-item flex-center">
+                        <a class="has-dropdown" 
+                        href="javascript:void(0);">
                             
-                                <i class="fa-regular fa-tags"></i>
+                                
+                                    <i class="fa-regular fa-book"></i>
+                                
+                                ARTICLE&nbsp;<i class="fa-solid fa-chevron-down"></i>
                             
-                            TAGS
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                              
                         
-                    </a>
-                </li>
-                <!-- Submenu -->
-                
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/archives">ARCHIVES</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/categories">CATEGORIES</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/tags">TAGS</a>
+                            </li>
+                        
+                    
             
+                
+                    <li class="drawer-menu-item flex-center">
+                        <a class="has-dropdown" 
+                        href="javascript:void(0);">
+                            
+                                
+                                    <i class="fa-regular fa-user"></i>
+                                
+                                ABOUT&nbsp;<i class="fa-solid fa-chevron-down"></i>
+                            
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                              
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/about">ME</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" target="_blank" rel="noopener" href="https://github.com/RiZhiZhaoYi">GITHUB</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" target="_blank" rel="noopener" href="https://www.rzzy.fun">BLOG</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/links">LINKS</a>
+                            </li>
+                        
+                    
+            
+
         </ul>
     </div>
 
@@ -365,25 +423,33 @@ mjx-container[display="true"] + br {
 
                 
 
+                
+
                 <h3 class="home-article-title">
-                    <a href="/2023/01/05/Hexo-Vercel%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/">
+                    <a href="/2023/01/05/hexo-vercel-build-blog/">
                         Hexo+Vercel搭建个人博客
                     </a>
                 </h3>
 
                 <div class="home-article-content markdown-body">
                     
-                        注意本文默认为Windows操作系统，且会去安装主题，如果不需要安装主题，可以直接到hexo官方文档-建站
+                        注意本文默认为Windows操作系统，且会去安装主题，如果不需要安装主题，可以直接到hexo官方文档-建站 
 安装Hexo
-前提：1.Node.js	Node.js版本限制2.Git没有的话百度安装一下这两个东西，最好直接下载最新版本的
+前提：1.Node.js	Node.js版本限制 2.Git没有的话百度安装一下这两个东西，最好直接下载最新版本的
 
-首先安装 h...
+首先安装...
                     
                 </div>
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Thu Jan 05 2023 16:26:25 GMT+0800">2023-01-05</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Thu Jan 05 2023 16:26:25 GMT+0800">
+                
+                    2023/01/05
+                
+            </span>
+        </span>
         
             <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
                 <ul>
@@ -412,7 +478,7 @@ mjx-container[display="true"] + br {
         
     </div>
 
-    <a href="/2023/01/05/Hexo-Vercel%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/2023/01/05/hexo-vercel-build-blog/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
             </li>
@@ -421,8 +487,10 @@ mjx-container[display="true"] + br {
 
                 
 
+                
+
                 <h3 class="home-article-title">
-                    <a href="/2023/01/05/%E6%9B%B4%E6%96%B0hexo%E7%89%88%E6%9C%AC/">
+                    <a href="/2023/01/05/update-hexo/">
                         更新hexo版本
                     </a>
                 </h3>
@@ -435,7 +503,13 @@ mjx-container[display="true"] + br {
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Thu Jan 05 2023 10:35:41 GMT+0800">2023-01-05</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Thu Jan 05 2023 10:35:41 GMT+0800">
+                
+                    2023/01/05
+                
+            </span>
+        </span>
         
             <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
                 <ul>
@@ -464,7 +538,7 @@ mjx-container[display="true"] + br {
         
     </div>
 
-    <a href="/2023/01/05/%E6%9B%B4%E6%96%B0hexo%E7%89%88%E6%9C%AC/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/2023/01/05/update-hexo/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
             </li>
@@ -473,8 +547,10 @@ mjx-container[display="true"] + br {
 
                 
 
+                
+
                 <h3 class="home-article-title">
-                    <a href="/2023/01/04/hexo%E4%B8%ADtags%E4%B8%8Ecategories%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/">
+                    <a href="/2023/01/04/hexo-tags-categories/">
                         hexo中tags与categories的使用方法
                     </a>
                 </h3>
@@ -496,7 +572,13 @@ categories将文章归类到 hexo 分类下
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Wed Jan 04 2023 18:06:02 GMT+0800">2023-01-04</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Wed Jan 04 2023 18:06:02 GMT+0800">
+                
+                    2023/01/04
+                
+            </span>
+        </span>
         
             <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
                 <ul>
@@ -525,7 +607,7 @@ categories将文章归类到 hexo 分类下
         
     </div>
 
-    <a href="/2023/01/04/hexo%E4%B8%ADtags%E4%B8%8Ecategories%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/2023/01/04/hexo-tags-categories/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
             </li>
@@ -534,8 +616,10 @@ categories将文章归类到 hexo 分类下
 
                 
 
+                
+
                 <h3 class="home-article-title">
-                    <a href="/2023/01/04/Bilibili%E5%8D%8A%E8%87%AA%E5%8A%A8%E5%88%A0%E9%99%A4%E5%8A%A8%E6%80%81/">
+                    <a href="/2023/01/04/semiauto-del-bilibili-dynamic/">
                         Bilibili半自动删除动态
                     </a>
                 </h3>
@@ -558,7 +642,13 @@ categories将文章归类到 hexo 分类下
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Wed Jan 04 2023 17:31:45 GMT+0800">2023-01-04</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Wed Jan 04 2023 17:31:45 GMT+0800">
+                
+                    2023/01/04
+                
+            </span>
+        </span>
         
             <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
                 <ul>
@@ -603,7 +693,7 @@ categories将文章归类到 hexo 分类下
         
     </div>
 
-    <a href="/2023/01/04/Bilibili%E5%8D%8A%E8%87%AA%E5%8A%A8%E5%88%A0%E9%99%A4%E5%8A%A8%E6%80%81/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/2023/01/04/semiauto-del-bilibili-dynamic/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
             </li>
@@ -612,8 +702,10 @@ categories将文章归类到 hexo 分类下
 
                 
 
+                
+
                 <h3 class="home-article-title">
-                    <a href="/2023/01/02/Linux%E7%AC%94%E8%AE%B0/">
+                    <a href="/2023/01/02/linux-notes/">
                         Linux笔记
                     </a>
                 </h3>
@@ -639,7 +731,13 @@ Linux目录作用
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Mon Jan 02 2023 20:35:15 GMT+0800">2023-01-02</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Mon Jan 02 2023 20:35:15 GMT+0800">
+                
+                    2023/01/02
+                
+            </span>
+        </span>
         
             <span class="home-article-category"><i class="fa-solid fa-folders"></i></i>&nbsp;
                 <ul>
@@ -668,12 +766,14 @@ Linux目录作用
         
     </div>
 
-    <a href="/2023/01/02/Linux%E7%AC%94%E8%AE%B0/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/2023/01/02/linux-notes/">Read more&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
             </li>
         
             <li class="home-article-item">
+
+                
 
                 
 
@@ -685,13 +785,19 @@ Linux目录作用
 
                 <div class="home-article-content markdown-body">
                     
-                        Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any problems when using Hexo, yo...
+                        Welcome to Hexo ! This is your very first post. Check documentation  for more info. If you get any problems when using Hexo, ...
                     
                 </div>
 
                 <div class="home-article-meta-info-container">
     <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;<span class="home-article-date" data-date="Mon Jan 02 2023 16:39:20 GMT+0800">2023-01-02</span></span>
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Mon Jan 02 2023 16:39:20 GMT+0800">
+                
+                    2023/01/02
+                
+            </span>
+        </span>
         
         
     </div>
@@ -749,7 +855,7 @@ Linux目录作用
             </div>
         
         <div class="theme-info info-item">
-            Powered by <a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;|&nbsp;Theme&nbsp;<a class="theme-version" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v0.4.6</a>
+            Powered by <a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;|&nbsp;Theme&nbsp;<a class="theme-version" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v0.5.1</a>
         </div>
         
         
@@ -774,6 +880,8 @@ Linux目录作用
                 Blog up for <span class="odometer" id="runtime_days" ></span> days <span class="odometer" id="runtime_hours"></span> hrs <span class="odometer" id="runtime_minutes"></span> Min <span class="odometer" id="runtime_seconds"></span> Sec
             </div>
         
+        
+
         
         
     </div>  

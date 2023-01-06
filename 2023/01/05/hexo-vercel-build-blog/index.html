@@ -38,10 +38,13 @@
     
 <link rel="stylesheet" href="/css/css2.css">
 
+
+    
+
     <script id="hexo-configurations">
     let REDEFINE = window.REDEFINE || {};
     REDEFINE.hexo_config = {"hostname":"example.com","root":"/","language":"en","path":"search.json"};
-    REDEFINE.theme_config = {"toc":{"enable":true,"number":true,"expand_all":false,"init_open":true},"style":{"primary_color":"#005080","avatar":"/images/avatar.svg","favicon":"/images/logo.ico","article_img_align":"center","right_side_width":"210px","content_max_width":"1000px","nav_color":{"left":"#f78736","right":"#367df7","transparency":35},"hover":{"shadow":true,"scale":false},"first_screen":{"enable":true,"background_image":{"light":"https://s1.ax1x.com/2023/01/04/pSFLmqg.jpg","dark":"https://s1.ax1x.com/2023/01/04/pSFLuZQ.jpg"},"title_color":{"light":"#fff","dark":"#d1d1b6"},"description":"RZZY's Blog"},"scroll":{"progress_bar":{"enable":true},"percent":{"enable":false}}},"local_search":{"enable":true,"preload":true},"code_block":{"copy":true,"style":"mac"},"pjax":{"enable":true},"lazyload":{"enable":true},"version":"0.4.6","friend_links":{"columns":2}};
+    REDEFINE.theme_config = {"toc":{"enable":true,"number":false,"expand_all":true,"init_open":true},"style":{"primary_color":"#005080","avatar":"/images/avatar.svg","favicon":"/images/logo.ico","article_img_align":"center","right_side_width":"210px","content_max_width":"1000px","nav_color":{"left":"#f78736","right":"#367df7","transparency":35},"hover":{"shadow":true,"scale":false},"first_screen":{"enable":true,"background_image":{"light":"https://s1.ax1x.com/2023/01/04/pSFLmqg.jpg","dark":"https://s1.ax1x.com/2023/01/04/pSFLuZQ.jpg"},"title_color":{"light":"#fff","dark":"#d1d1b6"},"description":"RZZY's Blog"},"scroll":{"progress_bar":{"enable":true},"percent":{"enable":false}}},"local_search":{"enable":true,"preload":true},"code_block":{"copy":true,"style":"mac"},"pjax":{"enable":true},"lazyload":{"enable":true},"version":"0.5.1","friend_links":{"columns":2}};
     REDEFINE.language_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
   </script>
 <meta name="generator" content="Hexo 6.3.0"><style>mjx-container[jax="SVG"] {
@@ -196,65 +199,97 @@ mjx-container[display="true"] + br {
             <div class="pc">
                 <ul class="menu-list">
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/" >
-                                
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="" 
+                                    href="/" >
                                     
-                                        <i class="fa-regular fa-house"></i>
+                                        
+                                            <i class="fa-regular fa-house"></i>
+                                        
+                                        HOME
                                     
-                                    HOME
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                            </li>
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/archives" >
-                                
+                        
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="has-dropdown" 
+                                    href="javascript:void(0);">
                                     
-                                        <i class="fa-regular fa-archive"></i>
+                                        
+                                            <i class="fa-regular fa-book"></i>
+                                        
+                                        ARTICLE&nbsp;<i class="fa-solid fa-chevron-down"></i>
                                     
-                                    ARCHIVES
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                                    <ul class="sub-menu">
+                                    
+                                        <li>
+                                        <a href="/archives">ARCHIVES
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/categories">CATEGORIES
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/tags">TAGS
+                                        </a>
+                                        </li>
+                                    
+                                    </ul>
+                                
+                            </li>
                     
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/categories" >
-                                
+                        
+                            <li class="menu-item">
+                                <!-- Menu -->
+                                <a class="has-dropdown" 
+                                    href="javascript:void(0);">
                                     
-                                        <i class="fa-regular fa-planet-ringed"></i>
+                                        
+                                            <i class="fa-regular fa-user"></i>
+                                        
+                                        ABOUT&nbsp;<i class="fa-solid fa-chevron-down"></i>
                                     
-                                    CATEGORIES
+                                </a>
+                                <!-- Submenu -->
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
-                    
-                        <li class="menu-item">
-                            <!-- Menu -->
-                            <a class="" 
-                                href="/tags" >
-                                
+                                    <ul class="sub-menu">
                                     
-                                        <i class="fa-regular fa-tags"></i>
+                                        <li>
+                                        <a href="/about">ME
+                                        </a>
+                                        </li>
                                     
-                                    TAGS
+                                        <li>
+                                        <a target="_blank" rel="noopener" href="https://github.com/RiZhiZhaoYi">GITHUB
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a target="_blank" rel="noopener" href="https://www.rzzy.fun">BLOG
+                                        </a>
+                                        </li>
+                                    
+                                        <li>
+                                        <a href="/links">LINKS
+                                        </a>
+                                        </li>
+                                    
+                                    </ul>
                                 
-                            </a>
-                            <!-- Submenu -->
-                            
-                        </li>
+                            </li>
                     
                     
                         <li class="menu-item search search-popup-trigger">
@@ -279,62 +314,85 @@ mjx-container[display="true"] + br {
     <div class="header-drawer">
         <ul class="drawer-menu-list">
             
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/" >
-                         
-                            
-                                <i class="fa-regular fa-house"></i>
-                            
-                            HOME
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
+                    <li class="drawer-menu-item flex-center">
+                        <a class="" 
+                        href="/" >
+                             
+                                
+                                    <i class="fa-regular fa-house"></i>
+                                
+                                HOME
+                            
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                    
             
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/archives" >
-                         
-                            
-                                <i class="fa-regular fa-archive"></i>
-                            
-                            ARCHIVES
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
-            
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/categories" >
-                         
-                            
-                                <i class="fa-regular fa-planet-ringed"></i>
-                            
-                            CATEGORIES
-                        
-                    </a>
-                </li>
-                <!-- Submenu -->
                 
-            
-                <li class="drawer-menu-item flex-center">
-                    <a class="" 
-                       href="/tags" >
-                         
+                    <li class="drawer-menu-item flex-center">
+                        <a class="has-dropdown" 
+                        href="javascript:void(0);">
                             
-                                <i class="fa-regular fa-tags"></i>
+                                
+                                    <i class="fa-regular fa-book"></i>
+                                
+                                ARTICLE&nbsp;<i class="fa-solid fa-chevron-down"></i>
                             
-                            TAGS
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                              
                         
-                    </a>
-                </li>
-                <!-- Submenu -->
-                
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/archives">ARCHIVES</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/categories">CATEGORIES</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/tags">TAGS</a>
+                            </li>
+                        
+                    
             
+                
+                    <li class="drawer-menu-item flex-center">
+                        <a class="has-dropdown" 
+                        href="javascript:void(0);">
+                            
+                                
+                                    <i class="fa-regular fa-user"></i>
+                                
+                                ABOUT&nbsp;<i class="fa-solid fa-chevron-down"></i>
+                            
+                        </a>
+                    </li>
+                    <!-- Submenu -->
+                              
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/about">ME</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" target="_blank" rel="noopener" href="https://github.com/RiZhiZhaoYi">GITHUB</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" target="_blank" rel="noopener" href="https://www.rzzy.fun">BLOG</a>
+                            </li>
+                        
+                            <li class="dropdown-item flex-center">
+                                <a class="dropdown-item" href="/links">LINKS</a>
+                            </li>
+                        
+                    
+            
+
         </ul>
     </div>
 
@@ -401,6 +459,10 @@ mjx-container[display="true"] + br {
 
     
     
+        <span class="article-wordcount article-meta-item">
+            <i class="fa-regular fa-file-word"></i>&nbsp;<span>1.9k Words</span>
+        </span>
+    
     
     
         <span class="article-pv article-meta-item">
@@ -415,9 +477,9 @@ mjx-container[display="true"] + br {
             
 
             <div class="article-content markdown-body">
-                <h1 id="注意"><a href="#注意" class="headerlink" title="注意"></a>注意</h1><p>本文默认为Windows操作系统，且会去安装主题，如果不需要安装主题，可以直接到<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/setup">hexo官方文档-建站<i class="fa-solid fa-up-right-from-square"></i></a></p>
+                <h1 id="注意"><a href="#注意" class="headerlink" title="注意"></a>注意</h1><p>本文默认为Windows操作系统，且会去安装主题，如果不需要安装主题，可以直接到<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/setup">hexo官方文档-建站 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p>
 <h1 id="安装Hexo"><a href="#安装Hexo" class="headerlink" title="安装Hexo"></a>安装Hexo</h1><blockquote>
-<p>前提：<br>1.Node.js	<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/#Node-js-%E7%89%88%E6%9C%AC%E9%99%90%E5%88%B6">Node.js版本限制<i class="fa-solid fa-up-right-from-square"></i></a><br>2.Git<br>没有的话百度安装一下这两个东西，最好直接下载最新版本的</p>
+<p>前提：<br>1.Node.js	<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/#Node-js-%E7%89%88%E6%9C%AC%E9%99%90%E5%88%B6">Node.js版本限制 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a><br>2.Git<br>没有的话百度安装一下这两个东西，最好直接下载最新版本的</p>
 </blockquote>
 <p>首先安装 hexo-cli</p>
 <div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install <span class="literal">-g</span> hexo<span class="literal">-cli</span></span><br></pre></td></tr></table></figure></div>
@@ -464,9 +526,9 @@ mjx-container[display="true"] + br {
 <p>最后执行</p>
 <div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo clean	<span class="comment"># 清除缓存文件 (db.json) 和已生成的静态文件 (public)。第一次建站可以不执行</span></span><br><span class="line">hexo generate <span class="comment"># 生成静态文件。</span></span><br><span class="line">hexo server <span class="comment"># 启动本地服务器。默认情况下，访问网址为： http://localhost:4000/。</span></span><br></pre></td></tr></table></figure></div>
 
-<p>打开 <a class="link" target="_blank" rel="noopener" href="http://localhost:4000/">http://localhost:4000/<i class="fa-solid fa-up-right-from-square"></i></a> 便可查看博客当前的效果了</p>
-<p>之后配置方面的操作就参考<a class="link" target="_blank" rel="noopener" href="https://redefine-docs.ohevan.com/docs/quick-start/">redefine主题的文档<i class="fa-solid fa-up-right-from-square"></i></a>进行操作</p>
-<p>如果你想使用其他主题，可以到<a class="link" target="_blank" rel="noopener" href="https://hexo.io/themes/">hexo 主题<i class="fa-solid fa-up-right-from-square"></i></a>中寻找喜欢的主题，根据主题提供的文档进行后续配置操作</p>
+<p>打开 <a class="link" target="_blank" rel="noopener" href="http://localhost:4000/">http://localhost:4000/ <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> 便可查看博客当前的效果了</p>
+<p>之后配置方面的操作就参考<a class="link" target="_blank" rel="noopener" href="https://redefine-docs.ohevan.com/docs/quick-start/">redefine主题的文档 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>进行操作</p>
+<p>如果你想使用其他主题，可以到<a class="link" target="_blank" rel="noopener" href="https://hexo.io/themes/">hexo 主题 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>中寻找喜欢的主题，根据主题提供的文档进行后续配置操作</p>
 <h1 id="部署到Vercel"><a href="#部署到Vercel" class="headerlink" title="部署到Vercel"></a>部署到Vercel</h1><p>首先到Github创建一个仓库，public和private都可以，对仓库没有任何要求</p>
 <p>然后到<code>blog/_config.yml</code>中，找到deploy，修改一下</p>
 <div class="highlight-container" data-rel="Yaml"><figure class="iseeu highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">deploy:</span></span><br><span class="line">  <span class="attr">type:</span> <span class="string">git</span></span><br><span class="line">  <span class="attr">repo:</span> <span class="string">仓库地址，https或者ssh地址都可以</span></span><br><span class="line">  <span class="attr">branch:</span> <span class="string">main</span></span><br></pre></td></tr></table></figure></div>
@@ -510,16 +572,16 @@ mjx-container[display="true"] + br {
 <p><img lazyload="" src="/images/loading.svg" data-src="https://s1.ax1x.com/2023/01/05/pSkoRAI.png" alt="添加记录"></p>
 <p>添加后，稍微等个几分钟，便可使用我们自己域名来访问博客了！</p>
 <p><img lazyload="" src="/images/loading.svg" data-src="https://s1.ax1x.com/2023/01/05/pSkTuKe.png" alt="域名添加成功"></p>
-<h1 id="写作"><a href="#写作" class="headerlink" title="写作"></a>写作</h1><p>这一部分建议直接看：<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/writing">官方文档<i class="fa-solid fa-up-right-from-square"></i></a></p>
+<h1 id="写作"><a href="#写作" class="headerlink" title="写作"></a>写作</h1><p>这一部分建议直接看：<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/writing">官方文档 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p>
 <p>写完一篇博客后，我们可以先预览一下效果</p>
-<div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo server <span class="comment"># 启动本地服务器，对博客的修改会实时更新。默认情况下，访问网址为： http://localhost:4000/。</span></span><br></pre></td></tr></table></figure></div>
+<div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo server <span class="comment"># 启动本地服务器。默认情况下，访问网址为： http://localhost:4000/。</span></span><br></pre></td></tr></table></figure></div>
 
 <p>没问题了，我们就需要重新部署下我们的博客</p>
 <p>在blog文件夹下，执行</p>
 <div class="highlight-container" data-rel="Powershell"><figure class="iseeu highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo clean	<span class="comment"># 清理静态文件</span></span><br><span class="line">hexo g	<span class="comment"># 生成静态文件</span></span><br><span class="line">hexo d	<span class="comment"># 一键部署</span></span><br></pre></td></tr></table></figure></div>
 
 <p>新的静态文件就会直接上传到GitHub上，大概10~20秒，Vercel便会给你发邮件，提醒你网站重新部署成功！</p>
-<p>关于标签和分类的用法可以参考我的另一篇文章：<a class="link" target="_blank" rel="noopener" href="https://rzzy.fun/2023/01/04/hexo%E4%B8%ADtags%E4%B8%8Ecategories%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/">hexo中tags与categories的使用方法<i class="fa-solid fa-up-right-from-square"></i></a></p>
+<p>关于标签和分类的用法可以参考我的另一篇文章：<a class="link" target="_blank" rel="noopener" href="https://rzzy.fun/2023/01/04/hexo-tags-categories/">hexo中tags与categories的使用方法 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p>
 <h1 id="其它"><a href="#其它" class="headerlink" title="其它"></a>其它</h1><h2 id="Vercel合理使用政策（从官网机翻而来）"><a href="#Vercel合理使用政策（从官网机翻而来）" class="headerlink" title="Vercel合理使用政策（从官网机翻而来）"></a>Vercel合理使用政策（从官网机翻而来）</h2><p>所有订阅计划都包括受此合理使用政策约束的带宽、构建和无服务器功能执行。以下是确定哪些项目属于我们的“合理使用”定义，哪些不属于的经验法则。</p>
 <p>合理使用的例子</p>
 <ul>
@@ -574,12 +636,12 @@ mjx-container[display="true"] + br {
 <td>Up to 5000 Images</td>
 </tr>
 </tbody></table>
-<h2 id="更新Hexo版本"><a href="#更新Hexo版本" class="headerlink" title="更新Hexo版本"></a>更新Hexo版本</h2><p>如果发现自己的Hexo的版本并不是最新版的，可以参考这篇文章进行更新：<a class="link" target="_blank" rel="noopener" href="https://rzzy.fun/2023/01/05/%E6%9B%B4%E6%96%B0hexo%E7%89%88%E6%9C%AC/">更新hexo版本<i class="fa-solid fa-up-right-from-square"></i></a></p>
+<h2 id="更新Hexo版本"><a href="#更新Hexo版本" class="headerlink" title="更新Hexo版本"></a>更新Hexo版本</h2><p>如果发现自己的Hexo的版本并不是最新版的，可以参考这篇文章进行更新：<a class="link" target="_blank" rel="noopener" href="https://rzzy.fun/2023/01/05/update-hexo/">更新hexo版本 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p>
 <p>主题的更新还是建议到主题的文档那里查找</p>
 <h1 id="结尾"><a href="#结尾" class="headerlink" title="结尾"></a>结尾</h1><p>如果是刚接触Hexo，强烈建议去读一下Hexo的官方文档！</p>
 <p>如果发现本文有什么错误，欢迎在评论区指出！</p>
 <blockquote>
-<p>参考内容:<br>1.<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/">Hexo官方文档<i class="fa-solid fa-up-right-from-square"></i></a><br>2.<a class="link" target="_blank" rel="noopener" href="https://redefine-docs.ohevan.com/docs/intro">redefine 主题文档<i class="fa-solid fa-up-right-from-square"></i></a><br>3.<a class="link" target="_blank" rel="noopener" href="https://vercel.com/docs">Vercel官方文档<i class="fa-solid fa-up-right-from-square"></i></a></p>
+<p>参考内容:<br>1.<a class="link" target="_blank" rel="noopener" href="https://hexo.io/zh-cn/docs/">Hexo官方文档 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a><br>2.<a class="link" target="_blank" rel="noopener" href="https://redefine-docs.ohevan.com/docs/intro">redefine 主题文档 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a><br>3.<a class="link" target="_blank" rel="noopener" href="https://vercel.com/docs">Vercel官方文档 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p>
 </blockquote>
 
             </div>
@@ -592,7 +654,7 @@ mjx-container[display="true"] + br {
         <li>Post author：日之朝矣</li>
         <li>Create time：2023-01-05 16:26:25</li>
         <li>
-            Post link：https://rzzy.fun/2023/01/05/Hexo-Vercel搭建个人博客/
+            Post link：https://rzzy.fun/2023/01/05/hexo-vercel-build-blog/
         </li>
         <li>
             Copyright Notice：All articles in this blog are licensed under <a class="license" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh">BY-NC-SA</a> unless stating additionally.
@@ -620,7 +682,7 @@ mjx-container[display="true"] + br {
                         <div class="article-next">
                             <a class="next"
                             rel="next"
-                            href="/2023/01/05/%E6%9B%B4%E6%96%B0hexo%E7%89%88%E6%9C%AC/"
+                            href="/2023/01/05/update-hexo/"
                             >
                                 <span class="title flex-center">
                                     <span class="post-nav-title-item">更新hexo版本</span>
@@ -700,7 +762,7 @@ mjx-container[display="true"] + br {
                 <div class="post-toc-wrap">
     <div class="post-toc">
         <div style="font-size: 1.3rem;margin-top: 0; margin-bottom: 0.8rem; transition-duration: 0.1s;"><i class="fa-solid fa-list"></i> <strong>Contents</strong></div>
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E6%84%8F"><span class="nav-number">1.</span> <span class="nav-text">注意</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%89%E8%A3%85Hexo"><span class="nav-number">2.</span> <span class="nav-text">安装Hexo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BB%BA%E7%AB%99"><span class="nav-number">3.</span> <span class="nav-text">建站</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%83%A8%E7%BD%B2%E5%88%B0Vercel"><span class="nav-number">4.</span> <span class="nav-text">部署到Vercel</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B7%BB%E5%8A%A0%E5%9F%9F%E5%90%8D"><span class="nav-number">5.</span> <span class="nav-text">添加域名</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%99%E4%BD%9C"><span class="nav-number">6.</span> <span class="nav-text">写作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%85%B6%E5%AE%83"><span class="nav-number">7.</span> <span class="nav-text">其它</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Vercel%E5%90%88%E7%90%86%E4%BD%BF%E7%94%A8%E6%94%BF%E7%AD%96%EF%BC%88%E4%BB%8E%E5%AE%98%E7%BD%91%E6%9C%BA%E7%BF%BB%E8%80%8C%E6%9D%A5%EF%BC%89"><span class="nav-number">7.1.</span> <span class="nav-text">Vercel合理使用政策（从官网机翻而来）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Vercel%E6%AF%8F%E6%9C%88%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97"><span class="nav-number">7.2.</span> <span class="nav-text">Vercel每月使用指南</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9B%B4%E6%96%B0Hexo%E7%89%88%E6%9C%AC"><span class="nav-number">7.3.</span> <span class="nav-text">更新Hexo版本</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BB%93%E5%B0%BE"><span class="nav-number">8.</span> <span class="nav-text">结尾</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E6%84%8F"><span class="nav-text">注意</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%89%E8%A3%85Hexo"><span class="nav-text">安装Hexo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BB%BA%E7%AB%99"><span class="nav-text">建站</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%83%A8%E7%BD%B2%E5%88%B0Vercel"><span class="nav-text">部署到Vercel</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B7%BB%E5%8A%A0%E5%9F%9F%E5%90%8D"><span class="nav-text">添加域名</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%99%E4%BD%9C"><span class="nav-text">写作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%85%B6%E5%AE%83"><span class="nav-text">其它</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Vercel%E5%90%88%E7%90%86%E4%BD%BF%E7%94%A8%E6%94%BF%E7%AD%96%EF%BC%88%E4%BB%8E%E5%AE%98%E7%BD%91%E6%9C%BA%E7%BF%BB%E8%80%8C%E6%9D%A5%EF%BC%89"><span class="nav-text">Vercel合理使用政策（从官网机翻而来）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Vercel%E6%AF%8F%E6%9C%88%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97"><span class="nav-text">Vercel每月使用指南</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9B%B4%E6%96%B0Hexo%E7%89%88%E6%9C%AC"><span class="nav-text">更新Hexo版本</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BB%93%E5%B0%BE"><span class="nav-text">结尾</span></a></li></ol>
     </div>
 </div>
             </div>
@@ -744,7 +806,7 @@ mjx-container[display="true"] + br {
             </div>
         
         <div class="theme-info info-item">
-            Powered by <a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;|&nbsp;Theme&nbsp;<a class="theme-version" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v0.4.6</a>
+            Powered by <a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;|&nbsp;Theme&nbsp;<a class="theme-version" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v0.5.1</a>
         </div>
         
         
@@ -769,6 +831,8 @@ mjx-container[display="true"] + br {
                 Blog up for <span class="odometer" id="runtime_days" ></span> days <span class="odometer" id="runtime_hours"></span> hrs <span class="odometer" id="runtime_minutes"></span> Min <span class="odometer" id="runtime_seconds"></span> Sec
             </div>
         
+        
+
         
         
     </div>  
