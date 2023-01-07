@@ -1,4 +1,3 @@
-https://www.rzzy.fun/2023/01/06/hello-world/
 https://www.rzzy.fun/2023/01/02/linux-notes/
 https://www.rzzy.fun/2023/01/05/hexo-vercel-build-blog/
 https://www.rzzy.fun/2023/01/05/update-hexo/
