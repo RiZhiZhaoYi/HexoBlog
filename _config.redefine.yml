@@ -16,10 +16,10 @@ style:
   primary_color: "#005080"
 
   # Avatar (You can use local image or image external link)
-  avatar: /images/avatar.svg # avatar of the author
+  avatar: http://rqdjmkfml.hn-bkt.clouddn.com/blog/blogAvatar.svg # avatar of the author
 
   # Favicon (You can use local image or image external link)
-  favicon: /images/logo.ico # favicon of the site
+  favicon: http://rqdjmkfml.hn-bkt.clouddn.com/blog/blogLogo.ico # favicon of the site
 
   # Article image align position
   article_img_align: center # value: left | center
@@ -45,8 +45,8 @@ style:
   first_screen:
     enable: true
     background_image:
-      light: https://s1.ax1x.com/2023/01/04/pSFLmqg.jpg # background image of the first screen, use relative path or external link (if your website is in subdirectory, use external link)
-      dark: https://s1.ax1x.com/2023/01/04/pSFLuZQ.jpg # background image of the first screen, use relative path or external link (if your website is in subdirectory, use external link)
+      light: http://rqdjmkfml.hn-bkt.clouddn.com/blog/blogBackground1.webp # background image of the first screen, use relative path or external link (if your website is in subdirectory, use external link)
+      dark: http://rqdjmkfml.hn-bkt.clouddn.com/blog/blogBackground2.webp # background image of the first screen, use relative path or external link (if your website is in subdirectory, use external link)
     title_color:
       light: "#fff" # first screen title color (light mode)
       dark: "#d1d1b6" # first screen title color (dark mode)，default:#d1d1b6
