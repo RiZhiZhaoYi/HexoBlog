@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "rzzy-blog",
+  "private_key_id": "28151dafa98bfcb75be7b8646a9eb64e93676227",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCdwFeeGEkNcXeS\nMAThx7kPeAkSZP+EpZAo/2SdSvMJzVVNO9nYa/0+sWC1UY7o2mKX4QY1Q98oiFZh\n+QEgSQMuVchx0JoptfR9zpF0BiEKVqnI2KFF2gkBsmGhWCtUoNKPy9/klgCV+O7i\n4CUyBVgQpw9K1SdqejJ6OKG6eT4nSktw+/VBHVX/XQUI0AUMhFNjoo3jILriE9un\nlFBj5QBNH5ADu+dWUFM228cM6fE0RhIWJb9k/2hFHNfBan41XBToGPLYAo0TbHF2\nhc5cAUxWk/+12g6Uluohyf42SmAxINR3tR0I0/46EOzSiTR3G5ePyjXGqQFAuua1\ng+Ns1mizAgMBAAECggEACbkqzWBS1GTLiXOzQVVlpznvWTZnd34a+iPvyDAv9ck1\nukp3nXreg6g8PUDXLawUSqdAkjTqQt3QcT5/XsWRUCBSeA1zCyIffUenuH6ON8xq\nr6oGmr8bMgMUOHUuSouVHu7ikHzccWIEG3DUahZhPLmHXEXyJYJ9rQHjmhJSDerS\nGsOPyo6sU5l/HN1IFKV0GVWPC1tVPRxB+pJr6nnylLeEiFA+UWAjcx28ot98V+V0\nNRyUYMYdDzSZ8hCAKteM4hSEDTraNCHgg0anYe58hnx00q5cz6qRdgbuwCpLYt/F\nKTqvQKEYtrPp8Q999txnkjUbeybjeTBWaXchuo7WaQKBgQDRyHL1C8DqAbgh/KT2\nqc3bFTZ4Il3CItvrvpDpbg5sAWgz6943BqBi7LqaRXiFogdebroyQbudprFxJ0Tf\n/bqaROD9Z3kZYuXT9Fl0/TCghOSXIcQ9+JjPuL3+JJj2Z5OIzareITHMX7158vkQ\nqdvlmkIgplZeJ1ocwNDM08w3OQKBgQDAgVwAbDawm5VxHAzUh5AMtd7dAbpYwy37\nVA8AHEiFvbA++8YS0aOHQy2kxWhH1fD/mpGTlFtIPOh96c/LcducUAvfp620xptM\nOK4pO3XsDPDzEvLVM7/sznvmxtBF8EN+fYeJooB9WB2aa5/KrN93PF9iZQdXNCJL\nqeIx1jETSwKBgD7SkmqDzI/HWAcFi7k6fKVBIwCy+fTrT4S3mtns1XDOsw/pcLB1\n0Y4OaotMhp0uOpqy+huWx8KcasMCCYQyjbEpM19vnzpU/ZKNuERqlidb5MDFoekV\nC14ZavwypYQU3H+5Z5QByNH1Ud61PpUY6PtHSMpSRccIbdnyfBT60EsxAoGBAIdB\nnMHTRq3Z8ytQ+RbO1QCJPLhuAV9ia8ld61g5hx8pA0+NmUMZtttP8R8HcNigUj9V\nfBmEMIrV+MiXYl/gdNwkReN0LhGJRg5M+NmRpK4g/Z7cXnA8dwpMnjOs1yN8x/90\n9alX2w22vr4EBnbh9fUSHzbEI187Cym8iGhZxYt3AoGAT8nxb0Zb7YomcM+D5WWV\nncOoGXuwrzxjt8OKgNNaMjvbCcEUnia2HyAgsNFcsDBPmbPd0kqWe2Ss9wJaQfzD\nYrFD7cY9cHmeEoDCVq1M+lp+EFhFjxVDboYH4CjYI6XPYB/h8ROFdhr1PyT9cUh6\nVce4I9fxU6URR/67ZtGTrqw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "service-account@rzzy-blog.iam.gserviceaccount.com",
+  "client_id": "112945707103598616148",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/service-account%40rzzy-blog.iam.gserviceaccount.com"
+}
