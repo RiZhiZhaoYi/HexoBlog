@@ -16,10 +16,10 @@ style:
   primary_color: "#005080"
 
   # Avatar (You can use local image or image external link)
-  avatar: https://s2.loli.net/2023/02/20/R496pig5eY3ldvz.webp # avatar of the author
+  avatar: https://s2.loli.net/2023/02/20/GRCKs6VLYBzWxur.webp # avatar of the author
 
   # Favicon (You can use local image or image external link)
-  favicon: https://s2.loli.net/2023/02/20/GRCKs6VLYBzWxur.webp # favicon of the site
+  favicon: https://s2.loli.net/2023/02/20/R496pig5eY3ldvz.webp # favicon of the site
 
   # Article image align position
   article_img_align: center # value: left | center
