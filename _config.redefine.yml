@@ -295,12 +295,15 @@ footer:
   start_time: 2023/1/2 17:43:00 # the starting time of your website, format: yyyy/mm/dd hh:mm:ss
   customize:  # customize footer message, can be html code
   icp: # ICP record number of your website, Can be null
+    enable: false
+    number: # ICP record number
+    url: # ICP record url
 
 # ---------------------------------------------------------------------------------------
 # Custom html code
 # ---------------------------------------------------------------------------------------
 inject:
-  enable: true
+  enable: false
   head: # inject code into <head> tag
     - 
     - 
@@ -313,4 +316,4 @@ inject:
 # Please go to github to update the latest version frequently
 # Github: https://github.com/EvanNotFound/hexo-theme-redefine
 # ---------------------------------------------------------------------------------------
-version: 1.1.2
+version: 1.1.3
