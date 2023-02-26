@@ -1,5 +1,5 @@
 ---
-title: ice-box activate device administrator mode
+title: 冰箱激活设备管理员模式失败解决方案
 tags: [adb,Android,MIUI]
 categories:
   - Android
