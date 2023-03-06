@@ -40,7 +40,7 @@ GLOBAL OPTIONS:
    --version, -v  print the version (default: false)
 
 ```
-如果出现以下内容，请将GOPATH/bin添加至环境变量(GOPATH指的是Golang的GOPATH所在目录)
+如果出现以下内容，请将GOPATH/bin添加至环境变量PATH中(GOPATH指的是Golang的GOPATH所在目录)
 ```
 swag : 无法将“swag”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
 
