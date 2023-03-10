@@ -13,7 +13,7 @@ timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://www.rzzy.fun
+url: https://rzzy.fun
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -132,7 +132,7 @@ hexo_submit_urls_to_search_engine:
   bing: 1 # 是否向bing提交，可选值：1 | 0（0：否；1：是）
   baidu: 1 # 是否向baidu提交，可选值：1 | 0（0：否；1：是）
   txt_path: submit_urls.txt ## 文本文档名， 需要推送的链接会保存在此文本文档里
-  baidu_host: https://rzzy.fun ## 在百度站长平台中注册的域名
+  baidu_host: https://www.rzzy.fun ## 在百度站长平台中注册的域名
   baidu_token: 1N3J4XVIcIRNI6ku ## 请注意这是您的秘钥， 所以请不要把它直接发布在公众仓库里!
   bing_host: https://rzzy.fun ## 在bing站长平台中注册的域名
   bing_token: 45e44e7a39064ff28b89d2b2431a7efa ## 请注意这是您的秘钥， 所以请不要把它直接发布在公众仓库里!
