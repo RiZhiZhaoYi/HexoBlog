@@ -74,6 +74,25 @@ style:
       enable: false
 
 # ---------------------------------------------------------------------------------------
+# Custom Settings
+# ---------------------------------------------------------------------------------------
+custom:
+  font: # custom font for the whole site
+    chinese: # custom font for Chinese
+      enable: false
+      font_family:  # the font family name of the url below
+      font_url:  # The url to the font stylesheet file (css)
+    english: # custom font for English
+      enable: false
+      font_family:  # the font family name of the url below
+      font_url:  # The url to the font stylesheet file (css)
+  formats: # custom font styles for the whole site
+    font_size: 16px # font size
+    line_height: 1.5 # line height
+
+
+
+# ---------------------------------------------------------------------------------------
 # Social contact link
 # ---------------------------------------------------------------------------------------
 social_contact: # social contact icons in the first screen, you can add more by using fontawesome icon names
@@ -170,7 +189,7 @@ code_block:
   custom_font: # custom font family, default: Ubuntu Mono
     enable: false
     font_family: # font family name
-    font_url: # font url
+    font_url: # The url to the font stylesheet file (css file)
 
 # ---------------------------------------------------------------------------------------
 # Table of Contents in the Sidebar
@@ -248,6 +267,12 @@ comment:
 # ---------------------------------------------------------------------------------------
 friend_links:
   columns: 2 # number of columns. 2 or 3
+
+# ---------------------------------------------------------------------------------------
+# Tags Page
+# ---------------------------------------------------------------------------------------
+tags:
+  style: blur # blur | cloud
 
 # ---------------------------------------------------------------------------------------
 # RSS
@@ -352,4 +377,4 @@ plugins:
 # Please go to github to update the latest version frequently
 # Github: https://github.com/EvanNotFound/hexo-theme-redefine
 # ---------------------------------------------------------------------------------------
-version: 1.2.1 #DELETE THIS LINE IN YOUR _config.redefine.yml
+version: 1.2.3 #DELETE THIS LINE IN YOUR _config.redefine.yml
