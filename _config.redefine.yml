@@ -285,10 +285,10 @@ comment:
       lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
     # Gitalk comment system. See https://github.com/gitalk/gitalk
     gitalk:
-      clientID: RiZhiZhaoYi # GitHub Application Client ID
-      clientSecret: BlogComment # GitHub Application Client Secret
-      repo: 00f230eee08ed0effef0 # GitHub repository
-      owner: c8e9c8584d22d281439295d5c7ac3ad93f4749d0 # GitHub repository owner
+      clientID: 00f230eee08ed0effef0 # GitHub Application Client ID
+      clientSecret: c8e9c8584d22d281439295d5c7ac3ad93f4749d0 # GitHub Application Client Secret
+      repo: BlogComment # GitHub repository
+      owner: RiZhiZhaoYi # GitHub repository owner
     # Twikoo comment system. See https://twikoo.js.org/
     twikoo:
       version: 1.6.10 # Twikoo version, do not modify if you dont know what it is
