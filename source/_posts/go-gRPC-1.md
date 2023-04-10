@@ -17,7 +17,7 @@ go get google.golang.org/grpc@latest
 
 ### 安装Protocol Buffers
 
-到https://github.com/protocolbuffers/protobuf/releases下载一份对应操作系统的protoc 比如windows64位下载`protoc-22.1-win64.zip`,解压到自己找的到的地方
+到 https://github.com/protocolbuffers/protobuf/releases 下载一份对应操作系统的protoc 比如windows64位下载`protoc-22.1-win64.zip`,解压到自己找的到的地方
 
 将该目录下的`bin`目录添加到环境变量中
 
