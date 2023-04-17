@@ -2,7 +2,8 @@
 title: go-gRPC-1
 tags: [gRPC,Golang,RPC]
 categories:
-  - Golang
+  - [Golang]
+  - [RPC]
 mathjax: true
 comment: true
 date: 2023-04-10 16:07:19
