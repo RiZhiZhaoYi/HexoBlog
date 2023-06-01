@@ -7,7 +7,9 @@ mathjax: true
 comment: true
 date: 2023-06-01 10:42:20
 ---
-IDEA从2023.1版本开始，创建web应用程序元素如Servlet、Listener、Filter这些模板需要自己定义，方式如下
+IDEA从2023.1版本开始，创建web应用程序元素如Servlet、Listener、Filter这些模板需要自己定义，
+官方文档链接:https://www.jetbrains.com/help/idea/creating-and-configuring-web-application-elements.html#elements-templates
+操作方式如下
 
 1. 按下以打开 IDE 设置，然后选择“编辑器 |文件和代码模板。`Ctrl+Alt+S`
 
