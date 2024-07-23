@@ -110,10 +110,10 @@ home_banner:
   # Whether to enable home banner
   enable: true
   # style of home banner
-  style: static # static or fixed
+  style: fixed # static or fixed
   # Home banner image
   image: 
-    light: https://s2.loli.net/2024/07/23/6iaTr4UeMykWqXc.webp # light mode
+    light: https://s2.loli.net/2024/07/23/ycCixfWV3TlrzLR.webp # light mode
     dark: https://s2.loli.net/2024/07/23/YoGPKd8V5SRuQ4B.webp # dark mode
   # Home banner title
   title: RZZY's Blog
