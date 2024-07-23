@@ -138,7 +138,7 @@ home_banner:
     # Title font size
     title_size: 2.8rem
     # Subtitle font size
-    subtitle_size: 1rem
+    subtitle_size: 1.5rem
     # Line height between title and subtitle
     line_height: 1.2
   # Home banner custom font
@@ -189,15 +189,9 @@ navbar:
     Home: 
       path: / 
       icon: fa-regular fa-house # can be empty
-    Archives: 
-      path: /archives 
-      icon: fa-regular fa-archive # can be e mpty
-    Categories:
-      path: /categories
-      icon: fa-regular fa-planet-ringed
-    Tags:
-      path: /tags
-      icon: fa-regular fa-tags
+    # Archives: 
+    #   path: /archives 
+    #   icon: fa-regular fa-archive # can be empty
     # Status: 
     #   path: https://status.ohevan.com/
     #   icon: fa-regular fa-chart-bar
@@ -338,7 +332,7 @@ comment:
     waline:
       serverUrl: https://waline.rzzy.fun # Waline server URL. e.g. https://example.example.com
       lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
-      emoji: ['https://unpkg.com/@waline/emojis@1.2.0/tieba'] # Waline emojis, see https://waline.js.org/guide/features/emoji.html
+      emoji: ['//unpkg.com/@waline/emojis@1.2.0/tieba'] # Waline emojis, see https://waline.js.org/guide/features/emoji.html
       recaptchaV3Key: wasd # Google reCAPTCHA v3 key. See https://waline.js.org/reference/client/props.html#recaptchav3key
       turnstileKey: # Turnstile key. See https://waline.js.org/reference/client/props.html#turnstilekey
       reaction: false # Waline reaction. See https://waline.js.org/reference/client/props.html#reaction
