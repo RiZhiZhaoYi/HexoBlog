@@ -15,7 +15,7 @@ info:
   # Author name
   author: 日之朝矣
   # Site URL
-  url: https://rzzy.fun
+  url: https://blog.rzzy.fun
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -72,7 +72,7 @@ global:
     percentage: false # percentage
   # Website counter
   website_counter:
-    url: https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js # counter API URL (no need to change)
+    url: https://cn.vercount.one/js # counter API URL (no need to change)
     enable: true # enable website counter or not
     site_pv: true # site page view
     site_uv: true # site unique visitor
@@ -206,7 +206,7 @@ navbar:
       submenus:
         Me: /about
         Github: https://github.com/RiZhiZhaoYi
-        Blog: https://rzzy.fun
+        Blog: https://blog.rzzy.fun
         Friends: /links
     # Links: 
     #   icon: fa-regular fa-link
@@ -431,7 +431,7 @@ plugins:
       # .... you can add more audios here
   # Mermaid JS. Requires hexo-filter-mermaid-diagrams (npm i hexo-filter-mermaid-diagrams). See https://mermaid.js.org/
   mermaid:
-    enable: true # enable mermaid or not
+    enable: false # enable mermaid or not
     version: "9.3.0" # default v9.3.0
 # PLUGINS <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
@@ -452,7 +452,7 @@ cdn:
   # Whether to enable CDN
   enable: true
   # CDN Provider
-  provider: aliyun # npmmirror, zstatic, sustech, staticfile, bootcdn, cdnjs, jsdelivr, unpkg, custom
+  provider: npmmirror # npmmirror, zstatic, sustech, staticfile, bootcdn, cdnjs, jsdelivr, unpkg, custom
   # Custom CDN URL
   # format example: https://cdn.custom.com/hexo-theme-redefine/${version}/source/${path}
   # The ${path} must leads to the root of the "source" folder of the theme
