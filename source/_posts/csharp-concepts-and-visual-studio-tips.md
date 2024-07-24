@@ -9,7 +9,7 @@ date: 2024-07-24 11:23:05
 ---
 ## C#语言, .NET Framework, .NET Core 三者关系
 
-**C#语言**：一门面向对象变成语言。
+**C#语言**：一门面向对象编程语言。
 
 **.NET Framework**：软件开发框架，主要用于Windows平台，可以使用多种语言进行开发。
 
@@ -115,7 +115,7 @@ CLS 公共语言规范 (Common Language Specification) CLS 是一组语言特性
 
 ### 代码补全
 
-一些代码补全能显著的提升我们书写代码的速度，这里仅列出一些前期常用的快捷补全，完整的代码补全可以到 `菜单栏 -> 工具 -> 代码片段管理器 -> 筛选语言CSharp`。
+代码补全能显著的提升我们书写代码的速度，这里仅列出一些前期常用的快捷补全，完整的代码补全可以到 `菜单栏 -> 工具 -> 代码片段管理器 -> 筛选语言CSharp`。
 
 键入后双击Tab键：
 
@@ -142,7 +142,7 @@ CLS 公共语言规范 (Common Language Specification) CLS 是一组语言特性
 `工具 -> 选项 -> 环境 -> 键盘 -> 应用以下其他键盘映射方案 -> 下拉选择Visual Studio Code`
 更改快捷键方案为 vscode 的快捷键。
 
-如果习惯于使用 JetBrains 系列如 IntelliJ IDEA，Goland，PyCharm等，可以到 JetBrains 官网下载 [ReSharper](https://www.jetbrains.com/zh-cn/resharper/)，ReSharper 是适用于 .NET 开发者的 Visual Studio 扩展程序，可以通过[免费教育许可证](https://www.jetbrains.com/zh-cn/community/education/#students)获取免费使用权。ReSharper安装后再次打开 Visual Code 时，会让你选择键盘映射方案，此时选择 IntelliJ IDEA 即可。
+如果习惯于使用 JetBrains 系列如 IntelliJ IDEA，Goland，PyCharm等，可以到 JetBrains 官网下载 [ReSharper](https://www.jetbrains.com/zh-cn/resharper/)，ReSharper 是适用于 .NET 开发者的 Visual Studio 扩展程序，可以通过[免费教育许可证](https://www.jetbrains.com/zh-cn/community/education/#students)获取免费使用权。ReSharper安装后再次打开 Visual Studio 时，会让你选择键盘映射方案，此时选择 IntelliJ IDEA 即可。
 
 {% notel blue 提示 %}
 注意，如果使用 ReSharper，一些自动补全如`propfull`的提示会被隐藏，但输入`propfull`后按两下 tab 键仍然能够使用。
@@ -152,7 +152,7 @@ CLS 公共语言规范 (Common Language Specification) CLS 是一组语言特性
 
 ## 解决方案与项目之间的关系
 
-当我们使用Visual Code创建项目时，会有一个解决方案的选项。
+当我们使用Visual Studio创建项目时，会有一个解决方案的选项。
 
 解决方案是一个容器，用于管理一个或多个项目。它提供了一种将相关项目分组在一起的方式，以便于开发、构建和部署。
 
@@ -162,7 +162,7 @@ CLS 公共语言规范 (Common Language Specification) CLS 是一组语言特性
 
 项目是解决方案的组成部分，是一个包含代码文件、资源、配置文件等的单元。项目通常对应于一个生成的应用程序或库。
 
-项目文件的扩展名根据项目类型不同而不同，例如 C# 项目文件的扩展名是 `.csproj`全程`C Sharp Project`。
+项目文件的扩展名根据项目类型不同而不同，例如 C# 项目文件的扩展名是 `.csproj`全称`C Sharp Project`。
 
 ### 解决方案和项目的关系
 
