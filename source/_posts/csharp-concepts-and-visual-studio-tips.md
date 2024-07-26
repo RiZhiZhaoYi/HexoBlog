@@ -195,3 +195,8 @@ MySolution
 `Project3` 是一个 Web 应用程序项目。
 
 
+## 参考内容
+
+> [菜鸟教程-C#教程](https://www.runoob.com/csharp/csharp-tutorial.html)
+>
+> [ChatGPT](https://chatgpt.com/)

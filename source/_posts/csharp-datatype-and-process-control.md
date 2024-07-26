@@ -3,7 +3,7 @@ title: C# 数据类型与流程控制
 tags: [C#]
 categories:
   - C#
-  - Base
+  - Basic
 mathjax: true
 comment: true
 date: 2024-07-25 13:08:53
@@ -163,13 +163,13 @@ public class Calculator
 
 说明：
 
-- **`<summary>`**：提供简短的说明。
-- **`<param>`**：描述方法参数。
-- **`<returns>`**：描述方法的返回值。
-- **`<remarks>`**：提供详细说明或备注。
-- **`<example>`**：提供示例代码。
-- **`<see>`** 和 **`<seealso>`**：用于创建代码元素的交叉引用。
-- **`<exception>`**：描述方法可能抛出的异常。
+- `<summary>`：提供简短的说明。
+- `<param>`：描述方法参数。
+- `<returns>`：描述方法的返回值。
+- `<remarks>`：提供详细说明或备注。
+- `<example>`：提供示例代码。
+- `<see>` 和 `<seealso>`：用于创建代码元素的交叉引用。
+- `<exception>`：描述方法可能抛出的异常。
 
 这时，在其他地方调用这个方法时，鼠标放在上面会提示你你写的这些信息。
 
@@ -677,7 +677,7 @@ A^B = 0011 0001
 
 ### 其他运算符
 
-下表列出了 C# 支持的其他一些重要的运算符，包括 **sizeof**、**typeof** 和 **? :**。
+下表列出了 C# 支持的其他一些重要的运算符，包括 **sizeof**、**typeof** 和 `? :`。
 
 | 运算符   | 描述                                   | 实例                                                         |
 | :------- | :------------------------------------- | :----------------------------------------------------------- |
@@ -838,3 +838,8 @@ foreach (var element in collection){
 
 跳过当前循环剩余语句，直接进入下一次循环;
 
+## 参考内容
+
+> [菜鸟教程-C#教程](https://www.runoob.com/csharp/csharp-tutorial.html)
+>
+> [ChatGPT](https://chatgpt.com/)
