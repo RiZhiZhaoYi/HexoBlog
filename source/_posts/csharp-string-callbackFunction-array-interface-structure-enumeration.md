@@ -1,5 +1,5 @@
 ---
-title: string，回调函数，数组，接口，结构，枚举
+title: C# string，回调函数，数组，接口，结构，枚举
 tags: [C#]
 categories:
   - C#
