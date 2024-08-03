@@ -220,6 +220,14 @@ namespace csharp基础
 
 ### param、ref、out
 
+在`C#`中，参数也有四个关键字来定义特殊的参数
+
+- `params`：定义可变数量的参数，其类型必须是一维数组，且必须放在最后一个参数的位置
+- `out`：定义一个被输出的参数，传递参数的引用，方法可以修改参数的值，调用前需要初始化。
+- `ref`：定义一个存放引用的参数，传递参数的引用，方法必须赋值给参数，调用前不需要初始化。
+- `in`：传递参数的引用，方法只能读取参数的值，不能修改，调用前需要初始化。
+
+
 `params` 关键字用于指定参数数组，使方法能够接受可变数量的参数，只能用于一个参数，并且必须是方法参数列表中的最后一个参数，参数类型本身必须是数组类型。
 
 ```c#
@@ -293,6 +301,45 @@ class Program
     }
 }
 ```
+
+`in`通过引用传递参数，但不允许方法修改参数的值。参数传递时被视为只读。调用方法之前，参数必须被初始化。
+
+```c#
+using System;
+
+class Program
+{
+    static void PrintValue(in int x)
+    {
+        Console.WriteLine(x); // 可以读取 x，但不能修改
+    }
+
+    static void Main()
+    {
+        int a = 10;
+        PrintValue(in a);
+        // a = 20; // 这行会导致编译错误，因为 x 是只读的
+    }
+}
+```
+
+### 使用元组作为返回值
+
+```c#
+public (int, string, bool) GetTuple()
+{
+    return (1, "hello", true);
+}
+
+var result = GetTuple();
+Console.WriteLine(result.Item1); // 1
+Console.WriteLine(result.Item2); // "hello"
+Console.WriteLine(result.Item3); // true
+
+// 或者通过结构元组获得返回值
+(int x, string y, bool z) = GetTuple();
+```
+
 
 
 

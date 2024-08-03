@@ -837,7 +837,7 @@ public static void Main(){
 ```c#
 // 常用方法
 // 将字符串转换为想要转换的枚举类型
-// Enum.Parse(); Enum.TrayParse();
+// Enum.Parse(); Enum.TryParse();
 // 下面的例子，即可以输入对应的枚举值，也可以输入枚举项的名字
 Season season = (Season)Enum.Parse(typeof(Season),Console.ReadLine()); // input:0 output: Spring
 
