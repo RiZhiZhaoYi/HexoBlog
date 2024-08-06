@@ -10,6 +10,8 @@ date: 2024-08-03 21:11:52
 ---
 
 
+
+
 `I/O`，其实也就是`Input/Output`输入与输出
 
 ## I/O类
@@ -135,7 +137,7 @@ C:\mydir\myfile.com.extension
 
 提供用于创建、复制、删除、移动和打开单个文件的静态方法，并有助于创建 [FileStream](https://learn.microsoft.com/zh-cn/dotnet/api/system.io.filestream?view=netframework-4.8) 对象
 
-### `File` 类的主要功能和常用方法
+### File 类的主要功能和常用方法
 
 以下是 `File` 类的主要功能和一些常用方法的详细介绍：
 
@@ -294,7 +296,7 @@ DateTime lastAccessTime = File.GetLastAccessTime(path);
 
 `FileInfo` 类封装了文件系统上的一个文件，并提供了获取文件属性和执行文件操作的功能。与 `File` 类不同的是，`FileInfo` 是面向对象的，可以保存文件的状态信息，并且适合频繁操作同一个文件的场景。
 
-### 创建 `FileInfo` 对象
+### 创建 FileInfo 对象
 
 要使用 `FileInfo` 类，需要首先创建一个 `FileInfo` 对象，指向某个具体的文件。
 
@@ -552,7 +554,7 @@ FileInfo fileInfo = new FileInfo(@"C:\example.txt");
 
 公开用于创建、移动和枚举目录和子目录的实例方法。 
 
-### 创建 `DirectoryInfo` 对象
+### 创建 DirectoryInfo 对象
 
 ```c#
 DirectoryInfo dirInfo = new DirectoryInfo(@"C:\example\newFolder");
@@ -655,6 +657,51 @@ DirectoryInfo dirInfo = new DirectoryInfo(@"C:\example\newFolder");
   FileSystemInfo[] entries = dirInfo.GetFileSystemInfos();
   ```
 
+## 流式操作
+
+流式操作（streaming operation）通常指的是**对数据进行逐块（逐行、逐字节等）处理的操作方式**。
+
+**流式操作的优势**
+
+- **低内存消耗**：逐块处理数据而不是一次性加载全部数据，可以显著降低内存使用。
+- **处理大型数据集**：适合处理无法一次性加载到内存中的大型数据集，如大文件或网络数据流。
+- **即时处理**：在数据尚未完全获取或处理完成之前就可以开始处理部分数据，提高响应速度
+
+**流式读写操作**：
+
+- 流式读操作：按块读取数据，处理每一块数据后再读取下一块。
+- 流式写操作：按块写入数据，每次写入一块数据。
+
+## 缓冲区
+
+### 写入
+
+缓冲区在写入时的作用：
+
+- **提高性能：** 缓冲区用于暂时存储写入操作的数据，直到缓冲区满或到达特定的条件时才将数据实际写入到目标（如文件或网络）。这样可以减少对目标的访问频率，优化性能，因为直接对目标设备的操作（如磁盘写入）通常比内存操作慢得多。
+- **减少操作次数：** 将多个小的写入操作合并成一个较大的写入操作可以减少磁盘I/O次数，提高效率。缓冲区中的数据被积累后，一次性写入可以减少对目标设备的访问，从而提高性能。
+
+缓冲区的行为：
+
+- **自动刷新：** 当缓冲区填满时，系统会自动将缓冲区中的数据写入到目标设备。这种自动刷新机制确保了数据及时被处理，而不需要每次写入都显式调用刷新操作。
+- **显式刷新：** 有些情况下，程序员可以显式调用刷新操作（如 `Flush` 方法），以确保缓冲区中的数据被立即写入到目标设备。这对于需要保证数据及时写入的场景（如日志记录）尤其重要。
+
+
+
+一些流（如`StreamWriter`）的实现会在 `Dispose()` 或 `Close()` 方法中自动调用 `Flush()`，以确保所有数据被正确写入，即使你没有显式调用 `Flush()`。
+
+### 读取
+
+缓冲区在读取时的作用：
+
+- **提高性能：** 缓冲区用于暂时存储从目标（如文件或网络）读取的数据，以减少对目标的访问次数。读取操作从目标中获取一块数据到缓冲区中，然后从缓冲区中读取数据。这样可以减少对目标的频繁访问，提高读取效率。
+- **减少延迟：** 读取缓冲区可以减少因目标设备（如磁盘）速度慢而导致的延迟。通过在内存中缓存数据，可以更快地响应读取请求。
+
+缓冲区的行为：
+
+- **按需填充：** 当读取操作请求数据时，缓冲区会从目标设备中获取一块数据。如果缓冲区中的数据不足，系统会自动从目标设备中读取更多数据来填充缓冲区。这种机制确保了在读取数据时可以尽可能快速地获取数据。
+- **读取操作：** 读取操作从缓冲区中获取数据，而不是直接访问目标设备。这使得读取操作更加高效，因为访问内存比访问磁盘要快得多。
+
 ## using语句
 
 `using` 语句是 C# 中用于简化资源管理的一种语法结构。它**确保在使用完资源后自动释放资源**，常用于处理实现了 `IDisposable` 接口的对象。
@@ -672,7 +719,7 @@ using(var resource = new ResourceType())
 
 为文件提供 Stream，既支持同步读写操作，也支持异步读写操作。
 
-### 创建 `FileStream` 对象
+### 创建 FileStream 对象
 
 `FileStream` 对象可以通过多种方式创建，常见的构造函数有：
 
@@ -788,7 +835,7 @@ static void Main(string[] args)
 
 `StreamWriter` 是用于写入字符到流中的一个类。常用于写入文本到文件或者其他流对象中。`StreamWriter` 使用特定的编码来将字符写入到基础流中。
 
-### 创建`StreamWirter`对象
+### 创建 StreamWirter 对象
 
 `StreamWriter` 提供多个构造函数，允许你指定流、文件路径、编码等参数。
 
@@ -840,13 +887,13 @@ StreamWriter writer = new StreamWriter(Stream stream, Encoding encoding);
   writer.Flush();
   ```
 
-- **Close**：关闭 `StreamWriter` 和基础流。（会调用`Dispose`）
+- **Close**：关闭 `StreamWriter` 和基础流。
 
   ```c#
   writer.Close();
   ```
 
-- **Dispose**：释放 `StreamWriter` 使用的所有资源（会自动调用`Flush()`与其`stream`的`Close()`）。
+- **Dispose**：释放 `StreamWriter` 使用的所有资源。
 
   ```c#
   writer.Dispose();
@@ -875,7 +922,7 @@ Console.WriteLine(readText); // 输出 "Hello, World!"
 
 `StreamReader` 是用于读取字符数据的类，主要从字节流中读取文本。
 
-### 创建`StreamReader`对象
+### 创建 StreamReader 对象
 
 `StreamReader` 提供了多种构造函数，允许从不同的输入源读取文本：
 
@@ -979,3 +1026,169 @@ else
 }
 ```
 
+## MemoryStream
+
+`MemoryStream` 是 .NET 中用于在内存中读写数据的一种流类型。它继承自 `Stream` 类，与其他流类型（如 `FileStream`）不同，`MemoryStream` 不会将数据写入磁盘或其他存储设备，而是将数据保存在内存中。
+
+
+
+特性
+
+- **内存存储：** 数据被保存在内存中的一个字节数组里，不涉及任何外部存储。
+- **高效性：** 由于数据在内存中，读写速度非常快，但受限于可用内存的大小。
+- **灵活性：** 支持动态增长，可以自动调整大小来适应数据的增加。
+
+使用场景
+
+- **临时存储：** 适用于需要临时存储数据的场景，例如中间数据的缓冲。
+- **数据处理：** 可以用于处理和操作字节数组，避免多次磁盘读写。
+- **序列化：** 适用于序列化和反序列化操作，方便在内存中处理对象的二进制表示。
+
+
+
+该类型实现了`IDisposasble`接口，但实际上并没有任何资源需要释放， 这意味着无需通过直接调用 Dispose() 或使用 `using` 对其进行处理。
+
+### 创建 MemoryStream 实例
+
+- **构造函数：**
+  - `MemoryStream()`：使用初始化为零的**可扩展容量**初始化 MemoryStream 类的新实例。
+  - `MemoryStream(byte[] buffer)`：基于指定的字节数组初始化 MemoryStream 类的**无法调整大小**的新实例。
+  - `MemoryStream(int capacity)`：创建一个具有指定初始容量的可扩展容量初始化 MemoryStream 类的新实例。
+
+```c#
+MemoryStream ms1 = new MemoryStream();
+
+MemoryStream ms2 = new MemoryStream(new byte[512]);
+
+MemoryStream ms3 = new MemoryStream(512);
+```
+
+### **常用属性**
+
+  - `Capacity`：获取或设置当前流的容量。
+  - `Length`：获取流的长度（即字节数）。
+  - `Position`：获取或设置当前流中的位置。
+
+### **常用方法**
+
+  - `Read(byte[] buffer, int offset, int count)`：从当前流中读取数据。
+  - `Write(byte[] buffer, int offset, int count)`：向当前流中写入数据。
+  - `ToArray()`：将流的内容写入字节数组。
+  - `WriteTo(Stream stream)`：将当前内存流的内容写入另一个流中。
+
+```c#
+MemoryStream ms = new MemoryStream(300);
+string s = "I am the bone of my sword. \nSteel is my body,and fire is my blood. \nI have created over a thousand blades. \nUnknown to death. \nNor known to life. \nHave withstood pain to create many weapons. \nYet those hands will never hold anything.\nSo as I pray, Unlimited Blade Works.";
+byte[] bytes = Encoding.UTF8.GetBytes(s);
+ms.Write(bytes,0,bytes.Length);
+
+// 因为刚才的写入，现在Position在尾部，需要改回0
+ms.Position = 0;
+byte[] readBytes = new byte[20];
+ms.Read(readBytes,0,readBytes.Length);
+Console.WriteLine(Encoding.UTF8.GetString(readBytes) + "\n"); // I am the bone of my
+
+// ToArray后输出
+byte[] toArrayBytes = ms.ToArray();
+Console.WriteLine(Encoding.UTF8.GetString(toArrayBytes) + "\n"); // 结果和字符串s一致
+
+// 将ms内容全部写入ms2
+MemoryStream ms2 = new MemoryStream(300);
+ms.WriteTo(ms2);
+Console.WriteLine(Encoding.UTF8.GetString(ms2.ToArray())); // 结果和字符串s一致
+```
+
+### 内部工作原理
+
+- **内存管理：** `MemoryStream` 使用一个内部字节数组来存储数据。默认情况下，这个数组会根据需要动态扩展。
+- **自动调整大小：** 当写入的数据超过当前容量时，`MemoryStream` 会自动增加内部数组的大小，以适应更多的数据。
+- **高效读写：** 由于数据存储在内存中，读写操作非常快，适合高性能需求的场景。
+
+### 注意事项
+
+- **内存限制：** 虽然 `MemoryStream` 很高效，但它受限于系统的可用内存。对于非常大的数据集，使用 `MemoryStream` 可能会导致内存不足的问题。
+- **数据持久性：** 数据仅存储在内存中，程序结束或 `MemoryStream` 对象被释放后，数据将会丢失。如果需要持久化数据，需要将数据保存到磁盘或其他存储介质。
+
+## StringWriter
+
+该类型实现了`IDisposasble`接口，但实际上并没有任何资源需要释放， 这意味着无需通过直接调用 Dispose() 或使用 `using` 对其进行处理。
+
+因为`SringWriter`实际上是对StringBuilder的封装，所以Flush()方法也是无用的。
+
+### 创建 StringWriter 对象
+
+```c#
+StringWriter sw1 = new StringWriter();
+
+// 使用 StringBuilder 创建StringWriter
+StringWriter sw2 = new StringWriter( new StringBuilder("Ciallo～(∠·ω< )⌒★") );
+```
+
+### 常用属性
+
+`Encoding`：获取写入输出的 `Encoding`
+
+```c#
+Encoding encoding = sw1.Encoding;
+```
+
+### 常用方法
+
+- write()：将数据写入文本流
+
+  ```c#
+  sw.Write("Ciallo～(∠·ω< )⌒★\n"); // 继承自TextWriter，与StreamWriter的该方法使用方式一致
+  ```
+
+  
+
+- writeLine()：将数据写入文本流，后跟行终止符。
+
+  ```c#
+  sw.WriteLine("Ciallo～(∠·ω< )⌒★\n");// 继承自TextWriter，与StreamWriter的该方法使用方式一致
+  ```
+
+- GetStringBuilder()：返回基础 `StringBuilder`。
+
+  ```c#
+  StringBuilder sb = sw.GetStringBuilder();
+  ```
+
+- ToString()：返回包含迄今为止写入到当前 `StringWriter` 中的字符的字符串。
+
+
+### 与StringBuilder的关系
+
+`StringWriter` 和 `StringReader` 是基于 `StringBuilder` 进行操作的类。它们提供了一种方便的方式来处理字符串数据，分别用于写入和读取字符串数据。由于继承自 `TextWriter`，其操作可能会比直接使用 `StringBuilder` 稍微多一些性能开销。
+
+使用场景：
+
+- **使用 `StringWriter`**：当需要与其他 `TextWriter` API 集成或进行逐行、逐块数据操作时。
+- **使用 `StringBuilder`**：当需要进行高效的字符串拼接、插入、删除等操作时。
+
+## StringReader
+
+### 创建 StringReader 实例
+
+```c#
+// 初始化从指定字符串进行读取的 StringReader 类的新实例。
+StringReader sr = new StringReader(String);
+```
+
+### 常用方法
+
+- Read()：读取输入字符串中的下一个字符并将该字符的位置提升一个字符。
+- ReadLine()：从当前字符串中读取一行字符并将数据作为字符串返回。
+- ReadBlock()：从当前流中读取字符并将数据写入缓冲区。
+- ReadToEnd()：读取从当前位置到字符串的结尾的所有字符并将它们作为单个字符串返回。
+- Peek()：返回下一个可用字符，但不使用它。
+
+## 参考内容
+
+> 参考内容：
+>
+> [Microsoft Learn .NET API](https://learn.microsoft.com/zh-cn/dotnet/api/system?view=net-8.0)
+>
+> [菜鸟教程 - C# 教程](https://www.runoob.com/csharp/csharp-tutorial.html)
+>
+> [ChatGPT](https://chatgpt.com/)
