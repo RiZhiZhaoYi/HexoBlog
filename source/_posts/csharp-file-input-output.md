@@ -657,6 +657,83 @@ DirectoryInfo dirInfo = new DirectoryInfo(@"C:\example\newFolder");
   FileSystemInfo[] entries = dirInfo.GetFileSystemInfos();
   ```
 
+## DriveInfo
+
+提供对有关驱动器的信息的访问。
+
+### 创建 DriveInfo 对象
+
+- `DriveInfo(string driveName)`: 使用指定的驱动器名称初始化 `DriveInfo` 类的新实例。
+
+  ```c#
+  DriveInfo driveInfo = new DriveInfo("C");
+  ```
+
+### 主要属性
+
+- `AvailableFreeSpace`: 获取驱动器上的可用空闲空间（以字节为单位）。
+
+  ```c#
+  long availableFreeSpace = driveInfo.AvailableFreeSpace;
+  ```
+
+- `DriveFormat`: 获取驱动器的文件系统格式（如 NTFS、FAT32）。
+
+  ```c#
+  string driveFormat = driveInfo.DriveFormat;
+  ```
+
+- `DriveType`: 获取驱动器的类型（如固定、可移动、CD-ROM、网络驱动器等）。
+
+  ```c#
+  DriveType driveType = driveInfo.DriveType;
+  ```
+
+- `IsReady`: 获取一个值，指示驱动器是否已准备好（即是否已插入并可访问）。
+
+  ```c#
+  bool isReady = driveInfo.IsReady;
+  ```
+
+- `Name`: 获取驱动器的名称。
+
+  ```c#
+  string driveName = driveInfo.Name;
+  ```
+
+- `RootDirectory`: 获取驱动器的根目录。
+
+  ```c#
+  DirectoryInfo rootDirectory = driveInfo.RootDirectory;
+  ```
+
+- `TotalFreeSpace`: 获取驱动器上的总空闲空间（以字节为单位）。
+
+  ```c#
+  long totalFreeSpace = driveInfo.TotalFreeSpace;
+  ```
+
+- `TotalSize`: 获取驱动器的总大小（以字节为单位）。
+
+  ```c#
+  long totalSize = driveInfo.TotalSize;
+  ```
+
+- `VolumeLabel`: 获取或设置驱动器的卷标。
+
+  ```c#
+  string volumeLabel = driveInfo.VolumeLabel;
+  driveInfo.VolumeLabel = "New Volume";
+  ```
+
+### 主要方法
+
+- `DriveInfo.GetDrives()`: 获取计算机上所有驱动器的数组。
+
+  ```
+  DriveInfo[] allDrives = DriveInfo.GetDrives();
+  ```
+
 ## 流式操作
 
 流式操作（streaming operation）通常指的是**对数据进行逐块（逐行、逐字节等）处理的操作方式**。
