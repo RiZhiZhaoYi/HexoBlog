@@ -465,4 +465,50 @@ date: 2024-08-02 22:23:25
 ```
 
 
+### 普通方法的代码片段
+
+使用`method`生成一个方法的代码片段，可通过`tab`键快速切换更改访问修饰符、返回值类型、方法名、参数列表
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>method</Title>
+			<Shortcut>method</Shortcut>
+			<Description>普通方法的代码片段</Description>
+			<Author>RiZhiZhaoYi</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Declarations>
+				<Literal Editable="true">
+					<ID>accessModifier</ID>
+          <Default>public</Default>
+				</Literal>
+				<Literal Editable="true">
+					<ID>returnType</ID>
+          <Default>void</Default>
+				</Literal>
+				<Literal Editable="true">
+					<ID>methodName</ID>
+					<Default>MyMethod</Default>
+				</Literal>
+				<Literal Editable="true">
+					<ID>paramList</ID>
+          <Default></Default>
+				</Literal>
+			</Declarations>
+			<Code Language="csharp"><![CDATA[$accessModifier$ $returnType$ $methodName$($paramList$)
+      {
+				$end$
+      }]]>
+			</Code>
+		</Snippet>
+	</CodeSnippet>
+</CodeSnippets>
+```
+
 
