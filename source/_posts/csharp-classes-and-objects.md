@@ -640,7 +640,7 @@ class Program
 
 ### 重载
 
-这部分仅介绍方法重载。
+#### 方法重载
 
 同名方法使用不同的参数列表，进而实现同一操作在不同对象上出现不同表现形式。
 
@@ -663,6 +663,55 @@ public class Person
 ```
 
 当然，构造函数也可以使用重载，只要参数列表不同即可。
+
+#### 运算符重载
+
+也就是重新定义运算符，下面是一个简单的例子
+
+```c#
+public static Box operator+ (Box b, Box c){
+    Box box = new Box();
+    box.length = b.length + c.length;
+    box.breadth = b.breadth + c.breadth;
+    box.height = b.height + c.height;
+    return box;
+}
+```
+
+```c#
+Box b1 = new Box();
+b1.length = 1;
+Box b2 = new Box();
+b2.length = 2;
+Console.WriteLine((b1+b2).length); // 输出3
+```
+
+实际上，我们经常比较字符串使用的`==`也是被重载过的运算符
+
+```c#
+// 该代码来自：System.String
+public static bool operator ==(string a, string b)
+{
+    return Equals(a, b);
+}
+```
+
+
+
+#### 可重载和不可重载运算符
+
+下表描述了 C# 中运算符重载的能力：
+
+| 运算符                                | 描述                                         |
+| :------------------------------------ | :------------------------------------------- |
+| +, -, !, ~, ++, --                    | 这些一元运算符只有一个操作数，且可以被重载。 |
+| +, -, *, /, %                         | 这些二元运算符带有两个操作数，且可以被重载。 |
+| ==, !=, <, >, <=, >=                  | 这些比较运算符可以被重载。                   |
+| &&, \|\|                              | 这些条件逻辑运算符不能被直接重载。           |
+| +=, -=, *=, /=, %=                    | 这些赋值运算符不能被重载。                   |
+| =, ., ?:, ->, new, is, sizeof, typeof | 这些运算符不能被重载。                       |
+
+
 
 ### 重写
 
