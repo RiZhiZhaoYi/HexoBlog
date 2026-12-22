@@ -5,6 +5,8 @@ categories:
   - proxy
 comment: true
 date: 2023-10-08 19:56:28
+# 备案准备：暂时不发布代理/机场配置类文章，源文件保留，备案完成后再评估
+published: false
 ---
 
 
@@ -236,4 +238,3 @@ pc git clone xxxxx
 # 该终端的命令自动代理 ，退出exit
 pc bash
 ```
-

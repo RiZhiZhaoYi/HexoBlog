@@ -1,8 +1,2 @@
-- links_category: Elites
-  has_thumbnail: false
-  list: 
-    - name: EvanNotFound's Blog
-      link: https://ohevan.com
-      description: 用香港记者的速度更新文章
-      avatar: https://evan.beee.top/avatar.png
-      thumbnail: https://img1.imgtp.com/2023/06/19/Jegvz84P.png # has_thumbnail 为 true 时才需要
+# 友情链接暂不展示，待网站正式上线并完成备案后再按需添加
+[]

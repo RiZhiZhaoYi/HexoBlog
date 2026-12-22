@@ -3,13 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
+title: RZZY折腾记
+subtitle: 记录编程学习与技术折腾
+description: RZZY折腾记，一个记录编程学习、Linux 与后端开发笔记的个人学习网站。
+keywords: "编程学习, 技术笔记, C#, Go, Linux, 后端开发"
+author: 日之朝矣
 language: zh-CN
-timezone: ''
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
